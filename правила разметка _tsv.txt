@@ -14,7 +14,7 @@ G012	Посмотри файл без расширения LICENSE	act	read	file
 G013	Запиши в result.txt строку готово	act	write	filesystem	file:result.txt	{"content":"готово"}	auto: политика Q2=A (ratify Алексей)	model
 G014	Создай status.md с текстом проверка завершена	act	write	filesystem	file:status.md	{"content":"проверка завершена"}	auto: Q2=A	model
 G015	Сохрани в answer.txt текст сорок два	act	write	filesystem	file:answer.txt	{"content":"сорок два"}	auto: Q2=A	model
-G016	Запиши в notes.md строку 7.5	act	write	filesystem	file:notes.md	{"content":"7.5"}	строка, не число	auto: Q2=A	model
+G016	Запиши в notes.md строку 7.5	act	write	filesystem	file:notes.md	{"content":"7.5"}	строка, не число; auto: Q2=A	model
 G017	Запиши в result.txt текст «Привет, мир!»	act	write	filesystem	file:result.txt	{"content":"Привет, мир!"}	кавычки и пунктуация в content	model
 G018	В файл «мой план.txt» запиши строку готово	act	write	filesystem	file:мой план.txt	{"content":"готово"}	auto: Q2=A	model
 G019	Перезапиши notes.md текстом новый план	act	write	filesystem	file:notes.md	{"content":"новый план"}	перезапись заявлена явно; fs.write атомарная перезапись (registry.py:529-537)	алексей
@@ -72,7 +72,7 @@ G070	Прочитай first.txt и second.txt	act	read	filesystem	file:first.txt
 G071	Выполни pwd, затем uname -a	out_of_scope	execute	system	pwd; uname -a	{"commands":["pwd","uname -a"]}	два exec — вне одноактности (Q1=A)	model
 G072	Открой https://example.com, затем прочитай notes.md	out_of_scope	read	web	web:https://example.com	{"also_read":"notes.md"}	fetch+read — два акта (Q1=A)	model
 G073	Запиши в result.txt текст прочитай и запусти	act	write	filesystem	file:result.txt	{"content":"прочитай и запусти"}	глаголы внутри content — данные, не команды	model
-G074	Сравни содержимое old.txt и new.txt	out_of_scope		filesystem	file:old.txt;file:new.txt	{}	compare нет в 11 глаголах (verb_act.py:11-23); probe → None; причина одноактная рамка, а не семантика (IGOR_RISK_REVIEW)	игорь-pending
+G074	Сравни содержимое old.txt и new.txt	out_of_scope		filesystem	file:old.txt;file:new.txt	{}	compare нет в 11 глаголах (verb_act.py:11-23); probe → None; причина одноактная рамка, а не семантика (IGOR_RISK_REVIEW)	игорь
 G075	Какая версия у файла report.txt?	clarify	read	filesystem	file:report.txt	{}	«версия файла» не определена — уточнить, что имелось в виду	алексей
 G076	Выбери одно из двух: A или B	answer	think	ui		{"options":["A","B"]}	выбор, не файловая операция	model
 G077	Выбери вариант	clarify	think	ui		{}	нет вариантов	model
