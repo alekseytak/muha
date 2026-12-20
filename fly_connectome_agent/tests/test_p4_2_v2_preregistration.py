@@ -577,19 +577,37 @@ def test_runner_cli_refuses_confirmatory_to_foreign_path_after_authorization(tmp
     assert not out.exists() and not prov.exists()
 
 
-def test_bundle_tool_refuses_an_unfrozen_manifest_and_reports_a_clean_v2_tree(tmp_path):
+def test_bundle_tool_reports_a_clean_v2_tree_before_the_run():
     """Доказательство «ничего не записано» — машинное, а не глазами: rc=0 по
-    check-empty, и подменённый манифест не собирается (rc=2)."""
+    check-empty на чистом дереве.
+
+    Как только P4.2.v2-прогон выполнен на этой машине (артефакты в
+    var/p4_2_v2/ — каталог под .gitignore), условие «ничего не записано»
+    ложно по факту, а не по регрессии кода. Тест громко скипается, а
+    остальной файл (отказ на подменённом манифесте) продолжает работать
+    всегда. """
     def run(*args):
         return subprocess.run([sys.executable, str(REPO / "scripts/collect_p4_2_bundle.py"), *args],
                               capture_output=True, text=True, timeout=180)
 
     declared = [REPO / "var/p4_2_v2" / a["filename"]
                 for a in proto.load(MANIFEST_PATH)["result_bundle"]["artifacts"]]
+    if [p for p in declared if p.exists()]:
+        pytest.skip(
+            "P4.2.v2-прогон уже выполнен на этой машине (артефакты в var/p4_2_v2/); "
+            "check-empty проверяется только на чистом дереве")
     res = run("--mode", "check-empty")
     assert res.returncode == 0, (res.stdout + res.stderr)[-800:]
     assert "все объявленные пути свободны" in res.stdout, res.stdout[-800:]
     assert not [p for p in declared if p.exists()], "на путях прогона уже что-то лежит"
+
+
+def test_bundle_tool_refuses_an_unfrozen_manifest(tmp_path):
+    """Подменённый манифест не собирается (rc=2) — независимо от того,
+    выполнен ли прогон: якорь на digest не должен зависеть от чистоты var/."""
+    def run(*args):
+        return subprocess.run([sys.executable, str(REPO / "scripts/collect_p4_2_bundle.py"), *args],
+                              capture_output=True, text=True, timeout=180)
 
     # правка, невидимая схеме: пробел в свободном тексте меняет canonical digest,
     # и сборщик обязан встать на якоре, а не собрать bundle по другому плану

@@ -50,9 +50,9 @@ class Agent8:
 @dataclass
 class Stage8Result:
     agents: int
-    reward_emotion_propagated: bool  # сосед感受 радость после награды источника
-    punishment_emotion_propagated: bool  # сосед感受 страх после штрафа
-    empathy_decay_works: bool  #遠 neighbor получает меньше, чем близкий
+    reward_emotion_propagated: bool  # соседняя радость после награды источника
+    punishment_emotion_propagated: bool  # соседний страх после штрафа
+    empathy_decay_works: bool  # дальний сосед получает меньше, чем близкий
     cognitive_ability_affects_M: bool  # M масштабируется когнитивной способностью
     risk_appetite_changes: bool  # эмоция меняет risk_appetite
     chain_of_emotion: list[dict]
@@ -148,7 +148,7 @@ if __name__ == "__main__":
     print("агентов:", res.agents)
     print("радость распространена:", res.reward_emotion_propagated)
     print("страх распространён:", res.punishment_emotion_propagated)
-    print("затухание эмпатии работает (близкий >遠):", res.empathy_decay_works)
+    print("затухание эмпатии работает (близкий > дальний):", res.empathy_decay_works)
     print("когнитивная способность влияет на M:", res.cognitive_ability_affects_M)
     print("risk_appetite меняется с эмоцией:", res.risk_appetite_changes)
     print("цепочка событий:", res.chain_of_emotion)

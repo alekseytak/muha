@@ -6,7 +6,7 @@
 Критерий приёмки: рой находит цель быстрее одиночного агента ≥ на 30%.
 
 Интеграция со стеком:
-  - PheromoneField (ATQEC-совместимый сигнал:マークiert и оценивает, НЕ делает commit).
+  - PheromoneField (ATQEC-совместимый сигнал: маркирует и оценивает, НЕ делает commit).
   - SwarmCoordinator.decide() — L3 «рекомендует», финальный commit — только Registrar.
   - GateKeeper — каждый моторный ход как verb-act Decider «выбирает».
   - OmegaRegistry — якорь результата рой-прохода.

@@ -637,7 +637,7 @@ EXECUTE — команда; THINK — ответ словами, когда де
     # ---------- разбор ответа LLM ----------
 
     VERB_PATTERN = re.compile(
-        r"^\s*(?P<verb>[A-Za-zА-Яа-я_]+)\s*:\s*(?P<rest>.+)$", re.MULTILINE
+        r"^\s*(?P<verb>[A-Za-z\u0410-\u044f_]+)\s*:\s*(?P<rest>.+)$", re.MULTILINE
     )
     RU_VERBS = {
         "прочитай": "read", "прочитать": "read", "читай": "read", "read": "read",

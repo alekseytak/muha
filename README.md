@@ -57,7 +57,7 @@ python3 -m venv .venv
 Отдельные шаги:
 
 ```bash
-.venv/bin/python -m pytest fly_connectome_agent/tests -q          # тесты агента (531)
+.venv/bin/python -m pytest fly_connectome_agent/tests -q          # тесты агента (657)
 .venv/bin/python -m pytest fly_connectome_agent/tests -q -k lif   # только LIF
 .venv/bin/python -m pytest fly_connectome_agent/tests -q -k stdp  # только обучение
 .venv/bin/python scripts/check_schemas.py                         # схемы манифестов
@@ -69,7 +69,9 @@ python3 -m venv .venv
 
 ## Состояние
 
-- Тесты агента: **531 зелёных**, пропущенных нет. Проверка схем — 5 проб,
+- Тесты агента: **657 зелёных, 1 пропущен** (последний — `check-empty` на
+  выполненном P4.2.v2-прогоне: `var/p4_2_v2/` занят, на чистом дереве он
+  проходит; см. `test_p4_2_v2_preregistration.py`). Проверка схем — 5 проб,
   проверка синтаксиса — весь python, включая код внутри документации.
 - Два гейта, которых раньше не было: `scripts/check_prose.py` (в русскую прозу не
   обязана просачиваться чужая письменность — иероглиф или латинская буква, похожая

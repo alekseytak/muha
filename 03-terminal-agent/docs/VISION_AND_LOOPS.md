@@ -5,18 +5,26 @@
 
 ---
 
-## 1. Память DSH: почему выключена
+## 1. Память DSH: была выключена, починена и включена
 
-`memory_remember` отвечает: «the storage-domain facility is not available in
-this profile — memory is disabled here».
+Обновление 2026-12-20. На момент записки (2026-11-21) `memory_remember` отвечал
+«the storage-domain facility is not available in this profile — memory is
+disabled here». Причина найдена и устранена: патч `inject = ["tools",
+"storageDomain"]` в установленном пакете `dsh-native-memory@0.2.0` + перезапуск
+`dsh web` (подтверждено: `memory_profile` и `memory_remember` работают,
+контрольный опыт на изолированном инстансе — плагин с `inject` видит
+`storageDomain`, без `inject` — нет; запись в `AUDIT.md` §32.3, записка
+`docs/HANDOFF_MEMORY_CHECK.md`, патч `patches/dsh-native-memory-inject.diff`).
 
-Что найдено:
+Ниже — исходный разбор на 2026-11-21, сохранён как история.
+
+Что было найдено тогда:
 
 | звено | состояние |
 |---|---|
 | пакет `dsh-native-memory@0.2.0` в профиле `web` | установлен, в `dsh.profile.bundles` |
 | инструменты `memory_*` | зарегистрированы (видны агенту) |
-| сервис `storageDomain` | плагин его **не получает** |
+| сервис `storageDomain` | плагин его **не получал** |
 | строки `storage`, `storage-json`, `storage-domain` | есть в бандле `@deepseek-ai/dsh-web-app` (вставка, не отключение) |
 
 Причина в коде плагина (`lib/index.mjs`):
@@ -34,17 +42,19 @@ if (storageDomain === void 0)
 живёт в другом слое композиции), память остаётся выключенной навсегда, хотя
 инструменты зарегистрированы.
 
-Кандидаты решения (каждый требует перезапуска `dsh web`):
+Кандидаты решения (каждый требует перезапуска `dsh web`) — так было на 21.11;
+выбран и применён вариант 2:
 
 1. Обновить `dsh-native-memory`, если в новой версии `inject` содержит
    `storageDomain` — проверить не удалось: npm-реестр недоступен из этой сети.
 2. Локально поправить `inject` в установленном пакете — правка в
-   `node_modules`, теряется при переустановке.
+   `node_modules`, теряется при переустановке. **Применено** (патч + перезапуск).
 3. Поднять `storage-domain` раньше в пользовательском слое
    `~/.dsh/profiles/web/cordis.patch.yml`.
 
-Пока память выключена, вехи проектов пишутся в репозиторий: этот файл,
-`AUDIT.md`, `ARCHITECTURE.md`.
+Пока память была выключена, вехи проектов писались в репозиторий: этот файл,
+`AUDIT.md`, `ARCHITECTURE.md`. Теперь память профиля работает — туда пишутся
+устойчивые факты проекта.
 
 ---
 

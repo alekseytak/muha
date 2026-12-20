@@ -180,7 +180,7 @@ class SNNStudent:
     violations: int = 0
     _ema_alpha: float = 0.05
     _spike_window: int = 8  # шагов симуляции на одно решение
-    epsilon: float = 0.05  #探索: доля случайных действий (минимум, чтобы не сбивать путь к цели)
+    epsilon: float = 0.05  # исследование: доля случайных действий (минимум, чтобы не сбивать путь к цели)
     epsilon_decay: float = 0.002
     epsilon_min: float = 0.05
 
