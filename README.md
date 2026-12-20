@@ -43,7 +43,7 @@ cd muha
 python3 -m venv .venv
 .venv/bin/pip install -r requirements-dev.txt
 
-./scripts/check.sh          # всё сразу: синтаксис + тесты + схемы манифестов + проза + журнал
+./scripts/check.sh          # всё сразу: синтаксис + тесты + схемы манифестов + проза + журнал + терминальный агент
 .venv/bin/python scripts/run_p4_validation.py --quick   # быстрый прогон 7 условий × 2 зеркальные задачи
 .venv/bin/python scripts/run_p4_validation.py --seeds 20 --probe   # полная матрица P4/P4.1, ~20 мин
 .venv/bin/python scripts/run_p4_validation.py --tasks mixed --seeds 20 --episodes 40   # смешанный поток
@@ -61,6 +61,7 @@ python3 -m venv .venv
 .venv/bin/python -m pytest fly_connectome_agent/tests -q -k lif   # только LIF
 .venv/bin/python -m pytest fly_connectome_agent/tests -q -k stdp  # только обучение
 .venv/bin/python scripts/check_schemas.py                         # схемы манифестов
+cd 03-terminal-agent && ../.venv/bin/python tests/run_tests.py     # терминальный агент (173)
 ```
 
 Полный научный стек (torch, snntorch, ray, numba, guppy) для проверок не нужен —
@@ -73,6 +74,9 @@ python3 -m venv .venv
   выполненном P4.2.v2-прогоне: `var/p4_2_v2/` занят, на чистом дереве он
   проходит; см. `test_p4_2_v2_preregistration.py`). Проверка схем — 5 проб,
   проверка синтаксиса — весь python, включая код внутри документации.
+- Тесты терминального агента: **173/173** (`03-terminal-agent/tests/run_tests.py`,
+  шаг 6/6 `check.sh`); их зависимости (Pillow, numpy, rich, scrapling, pyyaml)
+  в `requirements-dev.txt`.
 - Два гейта, которых раньше не было: `scripts/check_prose.py` (в русскую прозу не
   обязана просачиваться чужая письменность — иероглиф или латинская буква, похожая
   на кириллическую) и `scripts/check_journal.py` (журнал решений обязан читаться).
