@@ -127,3 +127,16 @@ python3 eval/real_tasks.py
 
 Все 32 воздержания быстрого пути — `write` без содержимого. Это не провал
 покрытия, а передача омеге вместо угадывания.
+
+## SFT Qwen2.5-1.5B-Instruct (Soup)
+
+`eval/sft_prepare.py` собирает chatml-JSONL из `cases_distill.json` тем же
+делением по семействам: 177 фраз (чётные) в `eval/sft/train.jsonl`, 152 (нечётные,
+14 невиданных семейств) в `eval/sft/held.jsonl`; `eval/sft/meta.json` хранит
+sha256 источника, обоих файлов и системного промпта. Цель — строка `глагол | домен`.
+
+`eval/sft_eval.py` считает покрытие и точность глагола/домена/joint на held;
+`--make-baseline` пишет baseline каскада правил: coverage 0.75,
+joint_of_all 0.6645 (правила не отвечают на 38 фраз, все write без содержимого).
+Ноутбук запуска — `colab_sft_qwen.ipynb` (нужен OAuth Алексея, локально GPU нет).
+Гипотеза H1: `model.joint_of_all > 0.6645` при seed 20260101; иначе SFT в каскад не идёт.

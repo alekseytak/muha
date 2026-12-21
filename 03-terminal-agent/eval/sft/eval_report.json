@@ -1,0 +1,67 @@
+{
+  "started_utc": "2026-12-21T15:44:21+00:00",
+  "held_sha256": "c4ab6f9ef1c1a49150b6cd0971313452b38cdac0b15b6586c4bfcf00f838a39b",
+  "source_sha256": "43b3590148bb206742e3d079dee5dc50dd17a5e0b05d588e932f40636860f01e",
+  "seed": 20260101,
+  "baseline_rules": {
+    "cases": 152,
+    "answered": 114,
+    "coverage": 0.75,
+    "verb_correct": 114,
+    "domain_correct": 101,
+    "joint_correct": 101,
+    "verb_accuracy_of_all": 0.75,
+    "domain_accuracy_of_all": 0.6645,
+    "joint_of_all": 0.6645,
+    "verb_accuracy_of_answered": 1.0,
+    "domain_accuracy_of_answered": 0.886,
+    "joint_of_answered": 0.886,
+    "per_verb": {
+      "read": [
+        60,
+        60,
+        57
+      ],
+      "write": [
+        10,
+        10,
+        10
+      ],
+      "log": [
+        2,
+        2,
+        0
+      ],
+      "recommend": [
+        2,
+        2,
+        1
+      ],
+      "veto": [
+        10,
+        10,
+        10
+      ],
+      "anchor": [
+        10,
+        10,
+        7
+      ],
+      "escalate": [
+        2,
+        2,
+        0
+      ],
+      "version": [
+        2,
+        2,
+        0
+      ],
+      "execute": [
+        16,
+        16,
+        16
+      ]
+    }
+  }
+}

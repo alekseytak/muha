@@ -1,0 +1,12 @@
+{
+  "source": "cases_distill.json",
+  "source_sha256": "43b3590148bb206742e3d079dee5dc50dd17a5e0b05d588e932f40636860f01e",
+  "seed": 20260101,
+  "system_prompt_sha256": "640cf9fe51248ac12c92347e2c6796d41990ee3039421d228e25b10eaf585bc9",
+  "train_cases": 177,
+  "held_cases": 152,
+  "train_sha256": "f2827231f7349f656bf9c2d287d1fa27114da213354ef7c3a9dec793e5d216e5",
+  "held_sha256": "c4ab6f9ef1c1a49150b6cd0971313452b38cdac0b15b6586c4bfcf00f838a39b",
+  "split": "families, even=train, odd=held",
+  "target_format": "verb | domain"
+}
