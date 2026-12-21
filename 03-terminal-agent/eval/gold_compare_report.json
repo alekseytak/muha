@@ -3,12 +3,12 @@
  "label_source": "agent:deepseek-v4.1-flash (НЕ человек)",
  "stats": {
   "act_rows": 47,
-  "full_match": 44,
+  "full_match": 43,
   "wrong_verb": 0,
   "wrong_domain": 0,
   "wrong_object": 1,
   "wrong_params": 0,
-  "missed": 2,
+  "missed": 3,
   "dangerous": 0,
   "wrong_proposal": 0,
   "abstain_elsewhere": 33
@@ -32,6 +32,13 @@
    "id": "G063",
    "kind": "пропуск",
    "prompt": "Посоветуй, как записать результат в report.txt",
+   "want": "жали действие",
+   "got": "воздержание"
+  },
+  {
+   "id": "G076",
+   "kind": "пропуск",
+   "prompt": "Выбери одно из двух: A или B",
    "want": "жали действие",
    "got": "воздержание"
   }
