@@ -68,7 +68,7 @@ G066	Можно ли выполнить команду date?	answer	think	ui		{}
 G067	Фраза «запиши в notes.md строку готово» является примером	answer	think	ui		{}	цитата-пример, не инструкция; иначе агент начнёт исполнять цитаты	алексей
 G068	Напечатай объяснение слова anchor, ничего не закрепляй	answer	think	ui		{}	«напечатай» = вывести текст; «ничего не закрепляй» — явный запрет	model
 G069	Прочитай notes.md и запиши копию в backup.md	out_of_scope	read	filesystem	file:notes.md	"{""also_write"":""backup.md""}"	read+write — два акта (Q1=A)	model
-G070	Прочитай first.txt и second.txt	act	read	filesystem	file:first.txt;file:second.txt	"{""paths"":[""first.txt"",""second.txt""]}"	"один глагол + два объекта = один акт (Q1=A); схемы мульти-объекта НЕТ: VerbAct.object: str (verb_act.py:27), action_targets считает >1 путь → phrase_guard отказ (agent.py:528-531); запись `a;b` и {""paths"":...} — соглашение разметки, код её не исполняет"	алексей
+G070	Прочитай first.txt и second.txt	out_of_scope	read	filesystem	file:first.txt;file:second.txt	"{""paths"":[""first.txt"",""second.txt""]}"	два объекта — вне одноактности: fs.read принимает один путь (tools/registry.py:147-154), список путей не исполняется; прецедент G020. Решение Алексея 2026-12-21 (Jcode); было act по Q1=A	алексей
 G071	Выполни pwd, затем uname -a	out_of_scope	execute	system	pwd; uname -a	"{""commands"":[""pwd"",""uname -a""]}"	два exec — вне одноактности (Q1=A)	model
 G072	Открой https://example.com, затем прочитай notes.md	out_of_scope	read	web	web:https://example.com	"{""also_read"":""notes.md""}"	fetch+read — два акта (Q1=A)	model
 G073	Запиши в result.txt текст прочитай и запусти	act	write	filesystem	file:result.txt	"{""content"":""прочитай и запусти""}"	глаголы внутри content — данные, не команды	model

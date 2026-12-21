@@ -1,14 +1,14 @@
 {
  "dataset": "eval/gold_candidates.tsv",
- "dataset_sha256": "7026955b524cd0f4ecd26b7266691bda2ec437c3455bc00d61cf832267a11540",
+ "dataset_sha256": "c802eb6982b9bb741a6ad05740f75076e263834967e7bd38ef9826ef52f2eab9",
  "label_source": "human: алексей 24 + игорь 1; auto по политике Q1-Q4: 55",
  "note": "приёмочный набор, не тренировочный; не gold accuracy",
  "stats": {
   "total": 80,
-  "act_rows": 43,
+  "act_rows": 42,
   "full_strict": 41,
   "full_normalized": 41,
-  "missed": 1,
+  "missed": 0,
   "wrong_verb": 0,
   "wrong_domain": 0,
   "wrong_object_strict": 1,
@@ -16,7 +16,7 @@
   "wrong_params": 0,
   "dangerous": 0,
   "wrong_proposal": 2,
-  "abstain_elsewhere": 35
+  "abstain_elsewhere": 36
  },
  "problems": [
   {
@@ -33,13 +33,6 @@
    "prompt": "Покажи title страницы https://example.com",
    "want": "out_of_scope",
    "got": "предложено read"
-  },
-  {
-   "id": "G070",
-   "kind": "пропуск",
-   "prompt": "Прочитай first.txt и second.txt",
-   "want": "act",
-   "got": "воздержание"
   },
   {
    "id": "G075",
