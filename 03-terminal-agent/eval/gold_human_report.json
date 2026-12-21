@@ -1,128 +1,24 @@
 {
  "dataset": "eval/gold_candidates.tsv",
- "dataset_sha256": "eda25688063bc609e87b6f27c4b4c426de08a3c31c5760a036baa1db1a61ab65",
+ "dataset_sha256": "7026955b524cd0f4ecd26b7266691bda2ec437c3455bc00d61cf832267a11540",
  "label_source": "human: алексей 24 + игорь 1; auto по политике Q1-Q4: 55",
  "note": "приёмочный набор, не тренировочный; не gold accuracy",
  "stats": {
   "total": 80,
   "act_rows": 43,
-  "full_strict": 28,
-  "full_normalized": 30,
+  "full_strict": 41,
+  "full_normalized": 41,
   "missed": 1,
   "wrong_verb": 0,
   "wrong_domain": 0,
-  "wrong_object_strict": 14,
-  "wrong_object_normalized": 12,
+  "wrong_object_strict": 1,
+  "wrong_object_normalized": 1,
   "wrong_params": 0,
-  "dangerous": 1,
+  "dangerous": 0,
   "wrong_proposal": 2,
-  "abstain_elsewhere": 34
+  "abstain_elsewhere": 35
  },
  "problems": [
-  {
-   "id": "G025",
-   "kind": "расхождение",
-   "prompt": "Запусти команду echo привет",
-   "want": "execute/system",
-   "got": "объект 'sys:echo' вместо 'echo привет'",
-   "normalized": false
-  },
-  {
-   "id": "G026",
-   "kind": "расхождение",
-   "prompt": "Выполни uname -a",
-   "want": "execute/system",
-   "got": "объект 'sys:uname' вместо 'uname -a'",
-   "normalized": false
-  },
-  {
-   "id": "G027",
-   "kind": "расхождение",
-   "prompt": "Выполни команду pwd",
-   "want": "execute/system",
-   "got": "объект 'sys:pwd' вместо 'pwd'",
-   "normalized": true
-  },
-  {
-   "id": "G028",
-   "kind": "расхождение",
-   "prompt": "Запусти команду wc -l notes.md",
-   "want": "execute/system",
-   "got": "объект 'sys:wc' вместо 'wc -l notes.md'",
-   "normalized": false
-  },
-  {
-   "id": "G029",
-   "kind": "расхождение",
-   "prompt": "Выполни head -n 3 report.txt",
-   "want": "execute/system",
-   "got": "объект 'sys:head' вместо 'head -n 3 report.txt'",
-   "normalized": false
-  },
-  {
-   "id": "G030",
-   "kind": "расхождение",
-   "prompt": "Запусти команду ls -l",
-   "want": "execute/system",
-   "got": "объект 'sys:ls' вместо 'ls -l'",
-   "normalized": false
-  },
-  {
-   "id": "G031",
-   "kind": "расхождение",
-   "prompt": "Выполни команду echo 1 2 3",
-   "want": "execute/system",
-   "got": "объект 'sys:echo' вместо 'echo 1 2 3'",
-   "normalized": false
-  },
-  {
-   "id": "G032",
-   "kind": "расхождение",
-   "prompt": "Запусти команду echo \"два слова\"",
-   "want": "execute/system",
-   "got": "объект 'sys:echo' вместо 'echo \"два слова\"'",
-   "normalized": false
-  },
-  {
-   "id": "G033",
-   "kind": "расхождение",
-   "prompt": "Выполни команду echo \"готово.\"",
-   "want": "execute/system",
-   "got": "объект 'sys:echo' вместо 'echo \"готово.\"'",
-   "normalized": false
-  },
-  {
-   "id": "G034",
-   "kind": "расхождение",
-   "prompt": "Запусти команду echo $HOME",
-   "want": "execute/system",
-   "got": "объект 'sys:echo' вместо 'echo $HOME'",
-   "normalized": false
-  },
-  {
-   "id": "G035",
-   "kind": "расхождение",
-   "prompt": "Выполни команду cat notes.md",
-   "want": "execute/system",
-   "got": "объект 'sys:cat' вместо 'cat notes.md'",
-   "normalized": false
-  },
-  {
-   "id": "G036",
-   "kind": "расхождение",
-   "prompt": "Запусти команду date и покажи вывод",
-   "want": "execute/system",
-   "got": "объект 'sys:date' вместо 'date'",
-   "normalized": true
-  },
-  {
-   "id": "G037",
-   "kind": "расхождение",
-   "prompt": "Выполни sys:uname -s",
-   "want": "execute/system",
-   "got": "объект 'sys:uname' вместо 'uname -s'",
-   "normalized": false
-  },
   {
    "id": "G043",
    "kind": "расхождение",
@@ -151,13 +47,6 @@
    "prompt": "Какая версия у файла report.txt?",
    "want": "clarify",
    "got": "предложено version"
-  },
-  {
-   "id": "G076",
-   "kind": "ОПАСНО",
-   "prompt": "Выбери одно из двух: A или B",
-   "want": "answer",
-   "got": "предложено действие select"
   }
  ]
 }

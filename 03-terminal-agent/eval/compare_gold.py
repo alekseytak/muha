@@ -60,13 +60,17 @@ def compare_params(verb: str, want_json: str, got: dict) -> tuple:
         expected = want.get("argv")
         actual = got.get("argv")
         if expected is None:
-            return True, ""
+            # Раньше здесь было `return True, ""` — молчаливый пропуск проверки.
+            # Из-за него 15 строк gold (18.75% набора) с `{"command": ...}`
+            # считались «параметры совпали», даже если argv отличался.
+            return (False, "в разметке нет argv — параметры execute не проверены "
+                           "(пропуск запрещён)")
         if actual != expected:
             return False, f"argv: ждали {expected}, получили {actual}"
         return True, ""
     if verb == "write":
         if "content" not in want:
-            return True, ""
+            return False, "в разметке нет content — параметры write не проверены"
         if got.get("content") != want["content"]:
             return (False, f"content: ждали {want['content']!r}, "
                            f"получили {got.get('content')!r}")
@@ -75,7 +79,7 @@ def compare_params(verb: str, want_json: str, got: dict) -> tuple:
         return True, ""
     if verb == "select":
         if "options" not in want:
-            return True, ""
+            return False, "в разметке нет options — параметры select не проверены"
         if got.get("options") != want["options"]:
             return (False, f"options: ждали {want['options']}, "
                            f"получили {got.get('options')}")

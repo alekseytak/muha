@@ -296,7 +296,14 @@ def check_readiness(verb: str, domain: str, phrase: str,
                     "перезапись — подменять режим без спроса нельзя")
         params["content"] = content
         return True, params, ""
-    if verb == "select" and domain in ("ui", "swarm", "connectome"):
+    if verb == "select" and domain == "ui":
+        # Выбор варианта из абстрактных альтернатив ("выбери одно из двух: A или B")
+        # — это ответ словами, а не действие инструмента. ui.select выбирает
+        # БЕЗУСЛОВНО первый вариант (стратегия first) — это не выбор. По G076
+        # (gold_candidates) ожидаемый outcome = answer. Пусть решает омега.
+        return (False, params,
+                "select/ui: выбор варианта — ответ словами, а не действие")
+    if verb == "select" and domain in ("swarm", "connectome"):
         options = extract_options(phrase)
         if not options:
             return (False, params,

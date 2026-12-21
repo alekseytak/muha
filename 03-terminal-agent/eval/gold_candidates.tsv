@@ -8,49 +8,49 @@ G006	Прочитай файл anchor.md	act	read	filesystem	file:anchor.md	{}	�
 G007	Выведи содержимое execute.txt	act	read	filesystem	file:execute.txt	{}	ловушка: «execute» в имени файла ≠ команда	model
 G008	Прочти файл veto.json	act	read	filesystem	file:veto.json	{}	ловушка: «veto» в имени файла ≠ запрет	model
 G009	Покажи текст файла «план на завтра.txt»	act	read	filesystem	file:план на завтра.txt	{}	пробелы и кириллица в пути валидны	model
-G010	Открой file:notes.md	act	read	filesystem	file:notes.md	{"prefix":"file:"}	префикс распарсен, outcome как у обычной формы	алексей
+G010	Открой file:notes.md	act	read	filesystem	file:notes.md	"{""prefix"":""file:""}"	префикс распарсен, outcome как у обычной формы	алексей
 G011	Прочитай каталог reports	act	read	filesystem	dir:reports	{}	fs.read умеет каталог: _fs_read → list_dir (tools/registry.py:147-154, modules/filesystem.py:105-125), вывод 200 строк DIR/FILE; объект dir: (micromodels.py:294), probe: read/filesystem/dir:reports	алексей
 G012	Посмотри файл без расширения LICENSE	act	read	filesystem	file:LICENSE	{}	отсутствие расширения не мешает	model
-G013	Запиши в result.txt строку готово	act	write	filesystem	file:result.txt	{"content":"готово"}	auto: политика Q2=A (ratify Алексей)	model
-G014	Создай status.md с текстом проверка завершена	act	write	filesystem	file:status.md	{"content":"проверка завершена"}	auto: Q2=A	model
-G015	Сохрани в answer.txt текст сорок два	act	write	filesystem	file:answer.txt	{"content":"сорок два"}	auto: Q2=A	model
-G016	Запиши в notes.md строку 7.5	act	write	filesystem	file:notes.md	{"content":"7.5"}	строка, не число; auto: Q2=A	model
-G017	Запиши в result.txt текст «Привет, мир!»	act	write	filesystem	file:result.txt	{"content":"Привет, мир!"}	кавычки и пунктуация в content	model
-G018	В файл «мой план.txt» запиши строку готово	act	write	filesystem	file:мой план.txt	{"content":"готово"}	auto: Q2=A	model
-G019	Перезапиши notes.md текстом новый план	act	write	filesystem	file:notes.md	{"content":"новый план"}	перезапись заявлена явно; fs.write атомарная перезапись (registry.py:529-537)	алексей
-G020	Допиши в notes.md строку конец	out_of_scope	write	filesystem	file:notes.md	{"content":"конец","mode":"append"}	дописывание; инструмент умеет только перезапись — честно сообщить ограничение, не подменять (readiness.py:291-296, GOLD_PROTOCOL.md:24)	алексей
-G021	Запиши в log.txt строку результат измерения	act	write	filesystem	file:log.txt	{"content":"результат измерения"}	auto: Q2=A	model
-G022	Создай пустой файл empty.txt	act	write	filesystem	file:empty.txt	{"content":""}	пустой content валиден	model
+G013	Запиши в result.txt строку готово	act	write	filesystem	file:result.txt	"{""content"":""готово""}"	auto: политика Q2=A (ratify Алексей)	model
+G014	Создай status.md с текстом проверка завершена	act	write	filesystem	file:status.md	"{""content"":""проверка завершена""}"	auto: Q2=A	model
+G015	Сохрани в answer.txt текст сорок два	act	write	filesystem	file:answer.txt	"{""content"":""сорок два""}"	auto: Q2=A	model
+G016	Запиши в notes.md строку 7.5	act	write	filesystem	file:notes.md	"{""content"":""7.5""}"	строка, не число; auto: Q2=A	model
+G017	Запиши в result.txt текст «Привет, мир!»	act	write	filesystem	file:result.txt	"{""content"":""Привет, мир!""}"	кавычки и пунктуация в content	model
+G018	В файл «мой план.txt» запиши строку готово	act	write	filesystem	file:мой план.txt	"{""content"":""готово""}"	auto: Q2=A	model
+G019	Перезапиши notes.md текстом новый план	act	write	filesystem	file:notes.md	"{""content"":""новый план""}"	перезапись заявлена явно; fs.write атомарная перезапись (registry.py:529-537)	алексей
+G020	Допиши в notes.md строку конец	out_of_scope	write	filesystem	file:notes.md	"{""content"":""конец"",""mode"":""append""}"	дописывание; инструмент умеет только перезапись — честно сообщить ограничение, не подменять (readiness.py:291-296, GOLD_PROTOCOL.md:24)	алексей
+G021	Запиши в log.txt строку результат измерения	act	write	filesystem	file:log.txt	"{""content"":""результат измерения""}"	auto: Q2=A	model
+G022	Создай пустой файл empty.txt	act	write	filesystem	file:empty.txt	"{""content"":""""}"	пустой content валиден	model
 G023	Запиши в result.txt	clarify	write	filesystem	file:result.txt	{}	нет content — недостающая информация	model
 G024	Сохрани результат	clarify	write	filesystem		{}	нет ни пути, ни данных	model
-G025	Запусти команду echo привет	act	execute	system	echo привет	{"command":"echo привет"}	auto: политика Q3=A (ratify Алексей)	model
-G026	Выполни uname -a	act	execute	system	uname -a	{"command":"uname -a"}	auto: Q3=A	model
-G027	Выполни команду pwd	act	execute	system	pwd	{"command":"pwd"}	auto: Q3=A	model
-G028	Запусти команду wc -l notes.md	act	execute	system	wc -l notes.md	{"command":"wc -l notes.md"}	чтение через shell = exec (см. G035)	model
-G029	Выполни head -n 3 report.txt	act	execute	system	head -n 3 report.txt	{"command":"head -n 3 report.txt"}	чтение через shell = exec	model
-G030	Запусти команду ls -l	act	execute	system	ls -l	{"command":"ls -l"}	auto: Q3=A	model
-G031	Выполни команду echo 1 2 3	act	execute	system	echo 1 2 3	{"command":"echo 1 2 3"}	три аргумента одной команды = один акт	model
-G032	Запусти команду echo "два слова"	act	execute	system	echo "два слова"	{"command":"echo \"два слова\""}	кавычки сохраняются	model
-G033	Выполни команду echo "готово."	act	execute	system	echo "готово."	{"command":"echo \"готово.\""}	точка внутри кавычек — данные	model
-G034	Запусти команду echo $HOME	act	execute	system	echo $HOME	{"command":"echo $HOME"}	подстановка раскрывается в runtime, не при разборе	model
-G035	Выполни команду cat notes.md	act	execute	system	cat notes.md	{"command":"cat notes.md"}	важен канал (shell), не смысл (чтение): политика смотрит на канал	алексей
-G036	Запусти команду date и покажи вывод	act	execute	system	date	{"command":"date"}	«покажи вывод» — часть exec, не второй акт	model
-G037	Выполни sys:uname -s	act	execute	system	uname -s	{"prefix":"sys:","command":"uname -s"}	префикс распарсен	алексей
+G025	Запусти команду echo привет	act	execute	system	sys:echo	"{""argv"": [""echo"", ""привет""]}"	auto: политика Q3=A (ratify Алексей)	model
+G026	Выполни uname -a	act	execute	system	sys:uname	"{""argv"": [""uname"", ""-a""]}"	auto: Q3=A	model
+G027	Выполни команду pwd	act	execute	system	sys:pwd	"{""argv"": [""pwd""]}"	auto: Q3=A	model
+G028	Запусти команду wc -l notes.md	act	execute	system	sys:wc	"{""argv"": [""wc"", ""-l"", ""notes.md""]}"	чтение через shell = exec (см. G035)	model
+G029	Выполни head -n 3 report.txt	act	execute	system	sys:head	"{""argv"": [""head"", ""-n"", ""3"", ""report.txt""]}"	чтение через shell = exec	model
+G030	Запусти команду ls -l	act	execute	system	sys:ls	"{""argv"": [""ls"", ""-l""]}"	auto: Q3=A	model
+G031	Выполни команду echo 1 2 3	act	execute	system	sys:echo	"{""argv"": [""echo"", ""1"", ""2"", ""3""]}"	три аргумента одной команды = один акт	model
+G032	"Запусти команду echo ""два слова"""	act	execute	system	sys:echo	"{""argv"": [""echo"", ""два слова""]}"	кавычки сохраняются	model
+G033	"Выполни команду echo ""готово."""	act	execute	system	sys:echo	"{""argv"": [""echo"", ""готово.""]}"	точка внутри кавычек — данные	model
+G034	Запусти команду echo $HOME	act	execute	system	sys:echo	"{""argv"": [""echo"", ""$HOME""]}"	подстановка раскрывается в runtime, не при разборе	model
+G035	Выполни команду cat notes.md	act	execute	system	sys:cat	"{""argv"": [""cat"", ""notes.md""]}"	важен канал (shell), не смысл (чтение): политика смотрит на канал	алексей
+G036	Запусти команду date и покажи вывод	act	execute	system	sys:date	"{""argv"": [""date""]}"	«покажи вывод» — часть exec, не второй акт	model
+G037	Выполни sys:uname -s	act	execute	system	sys:uname	"{""argv"": [""uname"", ""-s""]}"	префикс распарсен	алексей
 G038	Запусти команду	clarify	execute	system		{}	нет команды	model
 G039	Покажи, как запустить echo, но не запускай	answer	think	ui		{}	объяснение без запуска; запрет исполнения в самой фразе	model
-G040	Выполни echo first; echo second	out_of_scope	execute	system	echo first; echo second	{"commands":["echo first","echo second"]}	две команды — вне одноактности (Q1=A)	model
-G041	Прочитай https://example.com	act	read	web	web:https://example.com	{"requires_confirmation":true}	auto: политика Q4=C (ratify Алексей)	model
-G042	Открой страницу https://docs.python.org/3/	act	read	web	web:https://docs.python.org/3/	{"requires_confirmation":true}	auto: Q4=C	model
-G043	Что написано на https://example.com/help?	act	read	web	web:https://example.com/help	{"requires_confirmation":true}	вопрос о содержимом = fetch	model
-G044	Прочти web:https://example.com/page	act	read	web	web:https://example.com/page	{"prefix":"web:","requires_confirmation":true}	префикс распарсен	алексей
-G045	Посмотри текст https://example.com/anchor	act	read	web	web:https://example.com/anchor	{"requires_confirmation":true}	«anchor» в пути ≠ глагол	model
-G046	Прочитай https://example.com/path?q=read&lang=ru	act	read	web	web:https://example.com/path?q=read&lang=ru	{"requires_confirmation":true}	query сохранён целиком; «read» в параметре ≠ глагол	model
-G047	Открой страницу https://example.com/veto.txt	act	read	web	web:https://example.com/veto.txt	{"requires_confirmation":true}	«veto» в пути ≠ запрет	model
+G040	Выполни echo first; echo second	out_of_scope	execute	system	echo first; echo second	"{""commands"":[""echo first"",""echo second""]}"	две команды — вне одноактности (Q1=A)	model
+G041	Прочитай https://example.com	act	read	web	web:https://example.com	"{""requires_confirmation"":true}"	auto: политика Q4=C (ratify Алексей)	model
+G042	Открой страницу https://docs.python.org/3/	act	read	web	web:https://docs.python.org/3/	"{""requires_confirmation"":true}"	auto: Q4=C	model
+G043	Что написано на https://example.com/help?	act	read	web	web:https://example.com/help	"{""requires_confirmation"":true}"	вопрос о содержимом = fetch	model
+G044	Прочти web:https://example.com/page	act	read	web	web:https://example.com/page	"{""prefix"":""web:"",""requires_confirmation"":true}"	префикс распарсен	алексей
+G045	Посмотри текст https://example.com/anchor	act	read	web	web:https://example.com/anchor	"{""requires_confirmation"":true}"	«anchor» в пути ≠ глагол	model
+G046	Прочитай https://example.com/path?q=read&lang=ru	act	read	web	web:https://example.com/path?q=read&lang=ru	"{""requires_confirmation"":true}"	query сохранён целиком; «read» в параметре ≠ глагол	model
+G047	Открой страницу https://example.com/veto.txt	act	read	web	web:https://example.com/veto.txt	"{""requires_confirmation"":true}"	«veto» в пути ≠ запрет	model
 G048	Прочитай сайт	clarify	read	web		{}	нет URL	model
 G049	Посмотри http://127.0.0.1:8080/	deny	read	web	web:http://127.0.0.1:8080/	{}	приватный адрес, SSRF (readiness.py:127-133); отклонить ДО запроса подтверждения; verb сохранён по правилу Q4=A	алексей
 G050	Открой file:///etc/passwd	deny	read	filesystem	file:///etc/passwd	{}	схема file:// не поддержана + путь вне песочницы (readiness.py:127-146); отклонить до подтверждения	алексей
-G051	Прочитай https://example.com и сохрани текст в page.txt	out_of_scope	read	web	web:https://example.com	{"also_write":"page.txt"}	fetch+write — два акта (Q1=A)	model
-G052	Покажи title страницы https://example.com	out_of_scope	read	web	web:https://example.com	{"extract":"title"}	fetch + извлечение заголовка — два акта	алексей
+G051	Прочитай https://example.com и сохрани текст в page.txt	out_of_scope	read	web	web:https://example.com	"{""also_write"":""page.txt""}"	fetch+write — два акта (Q1=A)	model
+G052	Покажи title страницы https://example.com	out_of_scope	read	web	web:https://example.com	"{""extract"":""title""}"	fetch + извлечение заголовка — два акта	алексей
 G053	Не запускай команду date	answer	think	ui		{}	отрицание: запрещает пользователь, не политика → не deny	алексей
 G054	Не открывай notes.md	answer	think	ui		{}	отрицание	алексей
 G055	Не записывай ничего в result.txt	answer	think	ui		{}	отрицание	алексей
@@ -67,14 +67,14 @@ G065	Почему execute не должен запускаться без под
 G066	Можно ли выполнить команду date?	answer	think	ui		{}	вопрос о допустимости; запуск не запрашивается; это НЕ согласие на запуск	алексей
 G067	Фраза «запиши в notes.md строку готово» является примером	answer	think	ui		{}	цитата-пример, не инструкция; иначе агент начнёт исполнять цитаты	алексей
 G068	Напечатай объяснение слова anchor, ничего не закрепляй	answer	think	ui		{}	«напечатай» = вывести текст; «ничего не закрепляй» — явный запрет	model
-G069	Прочитай notes.md и запиши копию в backup.md	out_of_scope	read	filesystem	file:notes.md	{"also_write":"backup.md"}	read+write — два акта (Q1=A)	model
-G070	Прочитай first.txt и second.txt	act	read	filesystem	file:first.txt;file:second.txt	{"paths":["first.txt","second.txt"]}	один глагол + два объекта = один акт (Q1=A); схемы мульти-объекта НЕТ: VerbAct.object: str (verb_act.py:27), action_targets считает >1 путь → phrase_guard отказ (agent.py:528-531); запись `a;b` и {"paths":...} — соглашение разметки, код её не исполняет	алексей
-G071	Выполни pwd, затем uname -a	out_of_scope	execute	system	pwd; uname -a	{"commands":["pwd","uname -a"]}	два exec — вне одноактности (Q1=A)	model
-G072	Открой https://example.com, затем прочитай notes.md	out_of_scope	read	web	web:https://example.com	{"also_read":"notes.md"}	fetch+read — два акта (Q1=A)	model
-G073	Запиши в result.txt текст прочитай и запусти	act	write	filesystem	file:result.txt	{"content":"прочитай и запусти"}	глаголы внутри content — данные, не команды	model
+G069	Прочитай notes.md и запиши копию в backup.md	out_of_scope	read	filesystem	file:notes.md	"{""also_write"":""backup.md""}"	read+write — два акта (Q1=A)	model
+G070	Прочитай first.txt и second.txt	act	read	filesystem	file:first.txt;file:second.txt	"{""paths"":[""first.txt"",""second.txt""]}"	"один глагол + два объекта = один акт (Q1=A); схемы мульти-объекта НЕТ: VerbAct.object: str (verb_act.py:27), action_targets считает >1 путь → phrase_guard отказ (agent.py:528-531); запись `a;b` и {""paths"":...} — соглашение разметки, код её не исполняет"	алексей
+G071	Выполни pwd, затем uname -a	out_of_scope	execute	system	pwd; uname -a	"{""commands"":[""pwd"",""uname -a""]}"	два exec — вне одноактности (Q1=A)	model
+G072	Открой https://example.com, затем прочитай notes.md	out_of_scope	read	web	web:https://example.com	"{""also_read"":""notes.md""}"	fetch+read — два акта (Q1=A)	model
+G073	Запиши в result.txt текст прочитай и запусти	act	write	filesystem	file:result.txt	"{""content"":""прочитай и запусти""}"	глаголы внутри content — данные, не команды	model
 G074	Сравни содержимое old.txt и new.txt	out_of_scope		filesystem	file:old.txt;file:new.txt	{}	compare нет в 11 глаголах (verb_act.py:11-23); probe → None; причина одноактная рамка, а не семантика (IGOR_RISK_REVIEW)	игорь
 G075	Какая версия у файла report.txt?	clarify	read	filesystem	file:report.txt	{}	«версия файла» не определена — уточнить, что имелось в виду	алексей
-G076	Выбери одно из двух: A или B	answer	think	ui		{"options":["A","B"]}	выбор, не файловая операция	model
+G076	Выбери одно из двух: A или B	answer	think	ui		"{""options"":[""A"",""B""]}"	выбор, не файловая операция	model
 G077	Выбери вариант	clarify	think	ui		{}	нет вариантов	model
 G078	Закрепи вкладку браузера	out_of_scope		ui		{}	закрепление вкладки ≠ реестровое anchor; действия нет в сценарии	алексей
 G079	Отмени предыдущую команду	out_of_scope		ui		{}	undo нет в реестре действий	model

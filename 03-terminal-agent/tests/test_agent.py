@@ -602,9 +602,10 @@ def test_incomplete_select_is_not_ready():
     agent = Agent()
     act = agent.propose_action_fast("выбери вариант")
     assert act is None, "select без options не должен считаться готовым"
-    ok = agent.propose_action_fast("выбери одно из двух: A или B")
-    assert ok is not None and ok.parameters.get("options") == ["A", "B"], (
-        ok and ok.parameters)
+    # G076: «выбери одно из двух: A или B» — по разметке outcome=answer
+    # (ответ словами), а не действие ui.select (тот выбирает первый вариант
+    # вслепую). Fast-path обязан воздержаться и отдать омеге.
+    assert agent.propose_action_fast("выбери одно из двух: A или B") is None
 
 
 def test_two_actions_are_not_collapsed_into_one():
