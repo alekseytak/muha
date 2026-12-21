@@ -82,6 +82,7 @@ python3 eval/run_eval.py --limit 5 --no-save
 | скрипт | что делает | чем не является |
 |---|---|---|
 | `compare_gold.py` | сверяет fast-path с `gold_proposals.tsv`: покрытие, полное совпадение, пропуски, опасные предложения | не gold accuracy: метки модельные |
+| `compare_human.py` | сверяет fast-path с человеческой разметкой `gold_candidates.tsv` (SHA-256 в отчёте), строгий и нормализованный объект execute | не gold accuracy: метки зависят от политики Q1–Q4, не независимый оракул |
 | `real_tasks.py` | прогоняет осмысленные задачи настоящими инструментами, пишет партию в `real_tasks_log.tsv` с SHA-256 артефактов | модель не вызывается, песочница временная |
 | `hierarchical.py` | плоский каскад против иерархии L0–L5, кластерный bootstrap по семействам | правила всё ещё отвечают почти на всё |
 | `robustness.py` | кривая обучения, доверительные интервалы, пороги σ из октав | σ из архива не переносится |
@@ -97,6 +98,7 @@ python3 eval/run_eval.py --limit 5 --no-save
 
 ```sh
 python3 eval/compare_gold.py
+python3 eval/compare_human.py
 python3 eval/real_tasks.py
 ```
 
