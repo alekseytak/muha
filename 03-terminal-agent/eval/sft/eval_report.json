@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-21T15:44:21+00:00",
+  "started_utc": "2026-12-21T17:43:49+00:00",
   "held_sha256": "c4ab6f9ef1c1a49150b6cd0971313452b38cdac0b15b6586c4bfcf00f838a39b",
   "source_sha256": "43b3590148bb206742e3d079dee5dc50dd17a5e0b05d588e932f40636860f01e",
   "seed": 20260101,
@@ -61,6 +61,77 @@
         16,
         16,
         16
+      ]
+    }
+  },
+  "model": {
+    "cases": 152,
+    "answered": 151,
+    "coverage": 0.9934,
+    "verb_correct": 112,
+    "domain_correct": 99,
+    "joint_correct": 77,
+    "verb_accuracy_of_all": 0.7368,
+    "domain_accuracy_of_all": 0.6513,
+    "joint_of_all": 0.5066,
+    "verb_accuracy_of_answered": 0.7417,
+    "domain_accuracy_of_answered": 0.6556,
+    "joint_of_answered": 0.5099,
+    "per_verb": {
+      "write": [
+        39,
+        23,
+        31
+      ],
+      "read": [
+        60,
+        56,
+        53
+      ],
+      "log": [
+        3,
+        0,
+        1
+      ],
+      "recommend": [
+        2,
+        2,
+        0
+      ],
+      "veto": [
+        10,
+        10,
+        0
+      ],
+      "anchor": [
+        10,
+        0,
+        0
+      ],
+      "escalate": [
+        2,
+        0,
+        1
+      ],
+      "version": [
+        2,
+        1,
+        2
+      ],
+      "execute": [
+        16,
+        16,
+        9
+      ],
+      "select": [
+        5,
+        4,
+        2
+      ],
+      "think": [
+        2,
+        0,
+        0
       ]
     }
   }
