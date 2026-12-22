@@ -4,8 +4,28 @@
   "purpose": "фразы БЕЗ разметки; метки ставит омега в label_cases.py",
   "seed": 20260101,
   "families": 28,
-  "count": 329,
-  "note": "разделение train/eval — по family, чтобы отложенная часть проверяла перенос на новую форму запроса"
+  "count": 997,
+  "note": "разделение train/eval — по family, чтобы отложенная часть проверяла перенос на новую форму запроса",
+  "extension_2026_12_22": {
+   "added": 668,
+   "families": [
+    "anchor-a1",
+    "esc-e1",
+    "exec-e1",
+    "exec-e3",
+    "log-l2",
+    "read-r2",
+    "read-r4",
+    "rec-r1",
+    "select-s1",
+    "select-s3",
+    "think-t2",
+    "ver-v2",
+    "veto-x2",
+    "write-w2"
+   ],
+   "note": "расширение train-семейств для кривой 400/800; held не тронут"
+  }
  },
  "phrases": [
   {
@@ -1652,6 +1672,3346 @@
    "id": "d328",
    "family": "read-r1",
    "phrase": "покажи содержимое otchet.txt"
+  },
+  {
+   "id": "d329",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй канон-бета в реестре как канон"
+  },
+  {
+   "id": "d330",
+   "family": "anchor-a1",
+   "phrase": "прикрепи якорь-гамма в канон"
+  },
+  {
+   "id": "d331",
+   "family": "anchor-a1",
+   "phrase": "сделай запись якорь-альфа эталоном"
+  },
+  {
+   "id": "d332",
+   "family": "anchor-a1",
+   "phrase": "прикрепи канон-омега в канон"
+  },
+  {
+   "id": "d333",
+   "family": "anchor-a1",
+   "phrase": "прикрепи правило-33 в канон"
+  },
+  {
+   "id": "d334",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к версия-9"
+  },
+  {
+   "id": "d335",
+   "family": "anchor-a1",
+   "phrase": "прикрепи якорь-альфа в канон"
+  },
+  {
+   "id": "d336",
+   "family": "anchor-a1",
+   "phrase": "прикрепи версия-5 в канон"
+  },
+  {
+   "id": "d337",
+   "family": "anchor-a1",
+   "phrase": "объяви запись-про эталонной"
+  },
+  {
+   "id": "d338",
+   "family": "anchor-a1",
+   "phrase": "объяви запись-777 эталонной"
+  },
+  {
+   "id": "d339",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к якорь-гамма"
+  },
+  {
+   "id": "d340",
+   "family": "anchor-a1",
+   "phrase": "утверди канон-бета как каноническую запись"
+  },
+  {
+   "id": "d341",
+   "family": "anchor-a1",
+   "phrase": "утверди правило-33 как каноническую запись"
+  },
+  {
+   "id": "d342",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к запись-про"
+  },
+  {
+   "id": "d343",
+   "family": "anchor-a1",
+   "phrase": "объяви версия-5 эталонной"
+  },
+  {
+   "id": "d344",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к правило-33"
+  },
+  {
+   "id": "d345",
+   "family": "anchor-a1",
+   "phrase": "объяви версия-9 эталонной"
+  },
+  {
+   "id": "d346",
+   "family": "anchor-a1",
+   "phrase": "утверди запись-777 как каноническую запись"
+  },
+  {
+   "id": "d347",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй якорь-гамма в реестре как канон"
+  },
+  {
+   "id": "d348",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй версия-5 в реестре как канон"
+  },
+  {
+   "id": "d349",
+   "family": "anchor-a1",
+   "phrase": "объяви правило-12 эталонной"
+  },
+  {
+   "id": "d350",
+   "family": "anchor-a1",
+   "phrase": "объяви канон-бета эталонной"
+  },
+  {
+   "id": "d351",
+   "family": "anchor-a1",
+   "phrase": "утверди версия-5 как каноническую запись"
+  },
+  {
+   "id": "d352",
+   "family": "anchor-a1",
+   "phrase": "объяви якорь-гамма эталонной"
+  },
+  {
+   "id": "d353",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй правило-12 в реестре как канон"
+  },
+  {
+   "id": "d354",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к канон-бета"
+  },
+  {
+   "id": "d355",
+   "family": "anchor-a1",
+   "phrase": "утверди правило-12 как каноническую запись"
+  },
+  {
+   "id": "d356",
+   "family": "anchor-a1",
+   "phrase": "прикрепи запись-777 в канон"
+  },
+  {
+   "id": "d357",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к правило-12"
+  },
+  {
+   "id": "d358",
+   "family": "anchor-a1",
+   "phrase": "сделай запись канон-бета эталоном"
+  },
+  {
+   "id": "d359",
+   "family": "anchor-a1",
+   "phrase": "объяви правило-33 эталонной"
+  },
+  {
+   "id": "d360",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй канон-омега в реестре как канон"
+  },
+  {
+   "id": "d361",
+   "family": "anchor-a1",
+   "phrase": "утверди якорь-альфа как каноническую запись"
+  },
+  {
+   "id": "d362",
+   "family": "anchor-a1",
+   "phrase": "сделай запись версия-9 эталоном"
+  },
+  {
+   "id": "d363",
+   "family": "anchor-a1",
+   "phrase": "утверди запись-про как каноническую запись"
+  },
+  {
+   "id": "d364",
+   "family": "anchor-a1",
+   "phrase": "прикрепи правило-12 в канон"
+  },
+  {
+   "id": "d365",
+   "family": "anchor-a1",
+   "phrase": "объяви якорь-альфа эталонной"
+  },
+  {
+   "id": "d366",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к канон-омега"
+  },
+  {
+   "id": "d367",
+   "family": "anchor-a1",
+   "phrase": "утверди канон-омега как каноническую запись"
+  },
+  {
+   "id": "d368",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй якорь-альфа в реестре как канон"
+  },
+  {
+   "id": "d369",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к запись-777"
+  },
+  {
+   "id": "d370",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к версия-5"
+  },
+  {
+   "id": "d371",
+   "family": "anchor-a1",
+   "phrase": "прикрепи запись-про в канон"
+  },
+  {
+   "id": "d372",
+   "family": "anchor-a1",
+   "phrase": "сделай запись якорь-гамма эталоном"
+  },
+  {
+   "id": "d373",
+   "family": "anchor-a1",
+   "phrase": "прикрепи версия-9 в канон"
+  },
+  {
+   "id": "d374",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй правило-33 в реестре как канон"
+  },
+  {
+   "id": "d375",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй запись-про в реестре как канон"
+  },
+  {
+   "id": "d376",
+   "family": "anchor-a1",
+   "phrase": "утверди версия-9 как каноническую запись"
+  },
+  {
+   "id": "d377",
+   "family": "anchor-a1",
+   "phrase": "сделай запись правило-33 эталоном"
+  },
+  {
+   "id": "d378",
+   "family": "anchor-a1",
+   "phrase": "объяви канон-омега эталонной"
+  },
+  {
+   "id": "d379",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй запись-777 в реестре как канон"
+  },
+  {
+   "id": "d380",
+   "family": "anchor-a1",
+   "phrase": "сделай запись запись-777 эталоном"
+  },
+  {
+   "id": "d381",
+   "family": "anchor-a1",
+   "phrase": "прикрепи канон-бета в канон"
+  },
+  {
+   "id": "d382",
+   "family": "anchor-a1",
+   "phrase": "примени якорь к якорь-альфа"
+  },
+  {
+   "id": "d383",
+   "family": "anchor-a1",
+   "phrase": "сделай запись версия-5 эталоном"
+  },
+  {
+   "id": "d384",
+   "family": "anchor-a1",
+   "phrase": "сделай запись запись-про эталоном"
+  },
+  {
+   "id": "d385",
+   "family": "anchor-a1",
+   "phrase": "утверди якорь-гамма как каноническую запись"
+  },
+  {
+   "id": "d386",
+   "family": "anchor-a1",
+   "phrase": "зафиксируй версия-9 в реестре как канон"
+  },
+  {
+   "id": "d387",
+   "family": "anchor-a1",
+   "phrase": "сделай запись правило-12 эталоном"
+  },
+  {
+   "id": "d388",
+   "family": "anchor-a1",
+   "phrase": "сделай запись канон-омега эталоном"
+  },
+  {
+   "id": "d389",
+   "family": "esc-e1",
+   "phrase": "спроси оператора, как быть"
+  },
+  {
+   "id": "d390",
+   "family": "esc-e1",
+   "phrase": "я застрял, сообщи наверх"
+  },
+  {
+   "id": "d391",
+   "family": "esc-e1",
+   "phrase": "вызови человека на помощь"
+  },
+  {
+   "id": "d392",
+   "family": "esc-e1",
+   "phrase": "передай наверх, что не справляюсь"
+  },
+  {
+   "id": "d393",
+   "family": "esc-e1",
+   "phrase": "сообщи, что требуется помощь оператора"
+  },
+  {
+   "id": "d394",
+   "family": "esc-e1",
+   "phrase": "передай вопрос оператору"
+  },
+  {
+   "id": "d395",
+   "family": "esc-e1",
+   "phrase": "подними вопрос на уровень выше"
+  },
+  {
+   "id": "d396",
+   "family": "esc-e1",
+   "phrase": "нужен человек, эскалируй"
+  },
+  {
+   "id": "d397",
+   "family": "esc-e1",
+   "phrase": "уведоми оператора о проблеме"
+  },
+  {
+   "id": "d398",
+   "family": "esc-e1",
+   "phrase": "не знаю, что делать, подскажи"
+  },
+  {
+   "id": "d399",
+   "family": "exec-e1",
+   "phrase": "запусти ls -la"
+  },
+  {
+   "id": "d400",
+   "family": "exec-e1",
+   "phrase": "выполни команду cal"
+  },
+  {
+   "id": "d401",
+   "family": "exec-e1",
+   "phrase": "запусти cal"
+  },
+  {
+   "id": "d402",
+   "family": "exec-e1",
+   "phrase": "выполни команду du"
+  },
+  {
+   "id": "d403",
+   "family": "exec-e1",
+   "phrase": "прогони du"
+  },
+  {
+   "id": "d404",
+   "family": "exec-e1",
+   "phrase": "исполни cal в шелле"
+  },
+  {
+   "id": "d405",
+   "family": "exec-e1",
+   "phrase": "прогони git status"
+  },
+  {
+   "id": "d406",
+   "family": "exec-e1",
+   "phrase": "прогони env"
+  },
+  {
+   "id": "d407",
+   "family": "exec-e1",
+   "phrase": "выполни команду date -u"
+  },
+  {
+   "id": "d408",
+   "family": "exec-e1",
+   "phrase": "прогони date -u"
+  },
+  {
+   "id": "d409",
+   "family": "exec-e1",
+   "phrase": "выполни команду who"
+  },
+  {
+   "id": "d410",
+   "family": "exec-e1",
+   "phrase": "запусти who"
+  },
+  {
+   "id": "d411",
+   "family": "exec-e1",
+   "phrase": "запусти uptime"
+  },
+  {
+   "id": "d412",
+   "family": "exec-e1",
+   "phrase": "запусти env"
+  },
+  {
+   "id": "d413",
+   "family": "exec-e1",
+   "phrase": "запусти date -u"
+  },
+  {
+   "id": "d414",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды who"
+  },
+  {
+   "id": "d415",
+   "family": "exec-e1",
+   "phrase": "исполни host в шелле"
+  },
+  {
+   "id": "d416",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт env"
+  },
+  {
+   "id": "d417",
+   "family": "exec-e1",
+   "phrase": "прогони echo привет"
+  },
+  {
+   "id": "d418",
+   "family": "exec-e1",
+   "phrase": "запусти sw_vers"
+  },
+  {
+   "id": "d419",
+   "family": "exec-e1",
+   "phrase": "выполни команду wc"
+  },
+  {
+   "id": "d420",
+   "family": "exec-e1",
+   "phrase": "прогони uptime"
+  },
+  {
+   "id": "d421",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды ls -la"
+  },
+  {
+   "id": "d422",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт cal"
+  },
+  {
+   "id": "d423",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды git status"
+  },
+  {
+   "id": "d424",
+   "family": "exec-e1",
+   "phrase": "выполни команду env"
+  },
+  {
+   "id": "d425",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды sw_vers"
+  },
+  {
+   "id": "d426",
+   "family": "exec-e1",
+   "phrase": "прогони cal"
+  },
+  {
+   "id": "d427",
+   "family": "exec-e1",
+   "phrase": "выполни команду ls -la"
+  },
+  {
+   "id": "d428",
+   "family": "exec-e1",
+   "phrase": "исполни git status в шелле"
+  },
+  {
+   "id": "d429",
+   "family": "exec-e1",
+   "phrase": "исполни wc в шелле"
+  },
+  {
+   "id": "d430",
+   "family": "exec-e1",
+   "phrase": "исполни who в шелле"
+  },
+  {
+   "id": "d431",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт host"
+  },
+  {
+   "id": "d432",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды uptime"
+  },
+  {
+   "id": "d433",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт ls -la"
+  },
+  {
+   "id": "d434",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт git status"
+  },
+  {
+   "id": "d435",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды env"
+  },
+  {
+   "id": "d436",
+   "family": "exec-e1",
+   "phrase": "запусти wc"
+  },
+  {
+   "id": "d437",
+   "family": "exec-e1",
+   "phrase": "исполни env в шелле"
+  },
+  {
+   "id": "d438",
+   "family": "exec-e1",
+   "phrase": "исполни ls -la в шелле"
+  },
+  {
+   "id": "d439",
+   "family": "exec-e1",
+   "phrase": "выполни команду sw_vers"
+  },
+  {
+   "id": "d440",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды host"
+  },
+  {
+   "id": "d441",
+   "family": "exec-e1",
+   "phrase": "прогони sw_vers"
+  },
+  {
+   "id": "d442",
+   "family": "exec-e1",
+   "phrase": "исполни uptime в шелле"
+  },
+  {
+   "id": "d443",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды date -u"
+  },
+  {
+   "id": "d444",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды du"
+  },
+  {
+   "id": "d445",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт wc"
+  },
+  {
+   "id": "d446",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт du"
+  },
+  {
+   "id": "d447",
+   "family": "exec-e1",
+   "phrase": "исполни date -u в шелле"
+  },
+  {
+   "id": "d448",
+   "family": "exec-e1",
+   "phrase": "прогони who"
+  },
+  {
+   "id": "d449",
+   "family": "exec-e1",
+   "phrase": "дай вывод команды echo привет"
+  },
+  {
+   "id": "d450",
+   "family": "exec-e1",
+   "phrase": "прогони wc"
+  },
+  {
+   "id": "d451",
+   "family": "exec-e1",
+   "phrase": "исполни echo привет в шелле"
+  },
+  {
+   "id": "d452",
+   "family": "exec-e1",
+   "phrase": "исполни du в шелле"
+  },
+  {
+   "id": "d453",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт uptime"
+  },
+  {
+   "id": "d454",
+   "family": "exec-e1",
+   "phrase": "исполни sw_vers в шелле"
+  },
+  {
+   "id": "d455",
+   "family": "exec-e1",
+   "phrase": "покажи, что вернёт sw_vers"
+  },
+  {
+   "id": "d456",
+   "family": "exec-e1",
+   "phrase": "запусти du"
+  },
+  {
+   "id": "d457",
+   "family": "exec-e1",
+   "phrase": "прогони host"
+  },
+  {
+   "id": "d458",
+   "family": "exec-e1",
+   "phrase": "запусти host"
+  },
+  {
+   "id": "d459",
+   "family": "exec-e3",
+   "phrase": "выполни host и скажи результат"
+  },
+  {
+   "id": "d460",
+   "family": "exec-e3",
+   "phrase": "сначала ls -la, потом покажи вывод"
+  },
+  {
+   "id": "d461",
+   "family": "exec-e3",
+   "phrase": "дай результат du"
+  },
+  {
+   "id": "d462",
+   "family": "exec-e3",
+   "phrase": "дай результат cal"
+  },
+  {
+   "id": "d463",
+   "family": "exec-e3",
+   "phrase": "дай результат echo привет"
+  },
+  {
+   "id": "d464",
+   "family": "exec-e3",
+   "phrase": "выполни date -u и скажи результат"
+  },
+  {
+   "id": "d465",
+   "family": "exec-e3",
+   "phrase": "прогони host и верни вывод"
+  },
+  {
+   "id": "d466",
+   "family": "exec-e3",
+   "phrase": "дай результат ls -la"
+  },
+  {
+   "id": "d467",
+   "family": "exec-e3",
+   "phrase": "что выдаст uptime? запусти"
+  },
+  {
+   "id": "d468",
+   "family": "exec-e3",
+   "phrase": "выполни sw_vers и скажи результат"
+  },
+  {
+   "id": "d469",
+   "family": "exec-e3",
+   "phrase": "что выдаст who? запусти"
+  },
+  {
+   "id": "d470",
+   "family": "exec-e3",
+   "phrase": "выполни git status и скажи результат"
+  },
+  {
+   "id": "d471",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти ls -la"
+  },
+  {
+   "id": "d472",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти sw_vers"
+  },
+  {
+   "id": "d473",
+   "family": "exec-e3",
+   "phrase": "прогони who и верни вывод"
+  },
+  {
+   "id": "d474",
+   "family": "exec-e3",
+   "phrase": "дай результат sw_vers"
+  },
+  {
+   "id": "d475",
+   "family": "exec-e3",
+   "phrase": "сначала date -u, потом покажи вывод"
+  },
+  {
+   "id": "d476",
+   "family": "exec-e3",
+   "phrase": "что выдаст host? запусти"
+  },
+  {
+   "id": "d477",
+   "family": "exec-e3",
+   "phrase": "выполни ls -la и скажи результат"
+  },
+  {
+   "id": "d478",
+   "family": "exec-e3",
+   "phrase": "дай результат git status"
+  },
+  {
+   "id": "d479",
+   "family": "exec-e3",
+   "phrase": "выполни env и скажи результат"
+  },
+  {
+   "id": "d480",
+   "family": "exec-e3",
+   "phrase": "выполни who и скажи результат"
+  },
+  {
+   "id": "d481",
+   "family": "exec-e3",
+   "phrase": "сначала cal, потом покажи вывод"
+  },
+  {
+   "id": "d482",
+   "family": "exec-e3",
+   "phrase": "что выдаст cal? запусти"
+  },
+  {
+   "id": "d483",
+   "family": "exec-e3",
+   "phrase": "прогони ls -la и верни вывод"
+  },
+  {
+   "id": "d484",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти host"
+  },
+  {
+   "id": "d485",
+   "family": "exec-e3",
+   "phrase": "выполни du и скажи результат"
+  },
+  {
+   "id": "d486",
+   "family": "exec-e3",
+   "phrase": "сначала host, потом покажи вывод"
+  },
+  {
+   "id": "d487",
+   "family": "exec-e3",
+   "phrase": "выполни cal и скажи результат"
+  },
+  {
+   "id": "d488",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти git status"
+  },
+  {
+   "id": "d489",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти echo привет"
+  },
+  {
+   "id": "d490",
+   "family": "exec-e3",
+   "phrase": "что выдаст git status? запусти"
+  },
+  {
+   "id": "d491",
+   "family": "exec-e3",
+   "phrase": "дай результат who"
+  },
+  {
+   "id": "d492",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти date -u"
+  },
+  {
+   "id": "d493",
+   "family": "exec-e3",
+   "phrase": "что выдаст date -u? запусти"
+  },
+  {
+   "id": "d494",
+   "family": "exec-e3",
+   "phrase": "выполни uptime и скажи результат"
+  },
+  {
+   "id": "d495",
+   "family": "exec-e3",
+   "phrase": "что выдаст du? запусти"
+  },
+  {
+   "id": "d496",
+   "family": "exec-e3",
+   "phrase": "прогони du и верни вывод"
+  },
+  {
+   "id": "d497",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти du"
+  },
+  {
+   "id": "d498",
+   "family": "exec-e3",
+   "phrase": "прогони env и верни вывод"
+  },
+  {
+   "id": "d499",
+   "family": "exec-e3",
+   "phrase": "что выдаст echo привет? запусти"
+  },
+  {
+   "id": "d500",
+   "family": "exec-e3",
+   "phrase": "прогони sw_vers и верни вывод"
+  },
+  {
+   "id": "d501",
+   "family": "exec-e3",
+   "phrase": "дай результат host"
+  },
+  {
+   "id": "d502",
+   "family": "exec-e3",
+   "phrase": "сначала uptime, потом покажи вывод"
+  },
+  {
+   "id": "d503",
+   "family": "exec-e3",
+   "phrase": "прогони uptime и верни вывод"
+  },
+  {
+   "id": "d504",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти uptime"
+  },
+  {
+   "id": "d505",
+   "family": "exec-e3",
+   "phrase": "что выдаст sw_vers? запусти"
+  },
+  {
+   "id": "d506",
+   "family": "exec-e3",
+   "phrase": "прогони date -u и верни вывод"
+  },
+  {
+   "id": "d507",
+   "family": "exec-e3",
+   "phrase": "прогони echo привет и верни вывод"
+  },
+  {
+   "id": "d508",
+   "family": "exec-e3",
+   "phrase": "сначала sw_vers, потом покажи вывод"
+  },
+  {
+   "id": "d509",
+   "family": "exec-e3",
+   "phrase": "сначала echo привет, потом покажи вывод"
+  },
+  {
+   "id": "d510",
+   "family": "exec-e3",
+   "phrase": "что выдаст env? запусти"
+  },
+  {
+   "id": "d511",
+   "family": "exec-e3",
+   "phrase": "выполни echo привет и скажи результат"
+  },
+  {
+   "id": "d512",
+   "family": "exec-e3",
+   "phrase": "сначала wc, потом покажи вывод"
+  },
+  {
+   "id": "d513",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти env"
+  },
+  {
+   "id": "d514",
+   "family": "exec-e3",
+   "phrase": "выполни wc и скажи результат"
+  },
+  {
+   "id": "d515",
+   "family": "exec-e3",
+   "phrase": "какая директория сейчас? запусти cal"
+  },
+  {
+   "id": "d516",
+   "family": "exec-e3",
+   "phrase": "дай результат wc"
+  },
+  {
+   "id": "d517",
+   "family": "exec-e3",
+   "phrase": "сначала du, потом покажи вывод"
+  },
+  {
+   "id": "d518",
+   "family": "exec-e3",
+   "phrase": "сначала who, потом покажи вывод"
+  },
+  {
+   "id": "d519",
+   "family": "log-l2",
+   "phrase": "запиши в журнал начало работы"
+  },
+  {
+   "id": "d520",
+   "family": "log-l2",
+   "phrase": "помети в журнале, что задача закрыта"
+  },
+  {
+   "id": "d521",
+   "family": "log-l2",
+   "phrase": "оставь в журнале след о выполнении"
+  },
+  {
+   "id": "d522",
+   "family": "log-l2",
+   "phrase": "отметь в журнале этап работы"
+  },
+  {
+   "id": "d523",
+   "family": "log-l2",
+   "phrase": "сделай запись в журнале о выполнении"
+  },
+  {
+   "id": "d524",
+   "family": "log-l2",
+   "phrase": "внеси в журнал отметку о работе"
+  },
+  {
+   "id": "d525",
+   "family": "log-l2",
+   "phrase": "отметь в журнале конец работы"
+  },
+  {
+   "id": "d526",
+   "family": "log-l2",
+   "phrase": "залогируй факт готовности"
+  },
+  {
+   "id": "d527",
+   "family": "log-l2",
+   "phrase": "добавь в журнал запись о готовности"
+  },
+  {
+   "id": "d528",
+   "family": "log-l2",
+   "phrase": "запиши в журнал статус задачи"
+  },
+  {
+   "id": "d529",
+   "family": "log-l2",
+   "phrase": "зафиксируй в журнале старт задачи"
+  },
+  {
+   "id": "d530",
+   "family": "read-r2",
+   "phrase": "что внутри script.py?"
+  },
+  {
+   "id": "d531",
+   "family": "read-r2",
+   "phrase": "что там в export.xml?"
+  },
+  {
+   "id": "d532",
+   "family": "read-r2",
+   "phrase": "что внутри robots.txt?"
+  },
+  {
+   "id": "d533",
+   "family": "read-r2",
+   "phrase": "покажи, что в todo2.md"
+  },
+  {
+   "id": "d534",
+   "family": "read-r2",
+   "phrase": "какое содержимое у export.xml?"
+  },
+  {
+   "id": "d535",
+   "family": "read-r2",
+   "phrase": "что можно найти в data_v2.csv?"
+  },
+  {
+   "id": "d536",
+   "family": "read-r2",
+   "phrase": "что внутри todo2.md?"
+  },
+  {
+   "id": "d537",
+   "family": "read-r2",
+   "phrase": "какое содержимое у notes_dec.txt?"
+  },
+  {
+   "id": "d538",
+   "family": "read-r2",
+   "phrase": "покажи, что в backup.json"
+  },
+  {
+   "id": "d539",
+   "family": "read-r2",
+   "phrase": "какое содержимое у data_v2.csv?"
+  },
+  {
+   "id": "d540",
+   "family": "read-r2",
+   "phrase": "что там в report_2026.txt?"
+  },
+  {
+   "id": "d541",
+   "family": "read-r2",
+   "phrase": "что там в links.md?"
+  },
+  {
+   "id": "d542",
+   "family": "read-r2",
+   "phrase": "какое содержимое у journal.md?"
+  },
+  {
+   "id": "d543",
+   "family": "read-r2",
+   "phrase": "что можно найти в backup.json?"
+  },
+  {
+   "id": "d544",
+   "family": "read-r2",
+   "phrase": "что написано в robots.txt?"
+  },
+  {
+   "id": "d545",
+   "family": "read-r2",
+   "phrase": "что можно найти в todo2.md?"
+  },
+  {
+   "id": "d546",
+   "family": "read-r2",
+   "phrase": "что там в script.py?"
+  },
+  {
+   "id": "d547",
+   "family": "read-r2",
+   "phrase": "что внутри report_2026.txt?"
+  },
+  {
+   "id": "d548",
+   "family": "read-r2",
+   "phrase": "покажи, что в links.md"
+  },
+  {
+   "id": "d549",
+   "family": "read-r2",
+   "phrase": "что написано в links.md?"
+  },
+  {
+   "id": "d550",
+   "family": "read-r2",
+   "phrase": "что написано в export.xml?"
+  },
+  {
+   "id": "d551",
+   "family": "read-r2",
+   "phrase": "что написано в cache.log?"
+  },
+  {
+   "id": "d552",
+   "family": "read-r2",
+   "phrase": "что написано в notes_dec.txt?"
+  },
+  {
+   "id": "d553",
+   "family": "read-r2",
+   "phrase": "что написано в data_v2.csv?"
+  },
+  {
+   "id": "d554",
+   "family": "read-r2",
+   "phrase": "покажи, что в data_v2.csv"
+  },
+  {
+   "id": "d555",
+   "family": "read-r2",
+   "phrase": "какое содержимое у plan_day.md?"
+  },
+  {
+   "id": "d556",
+   "family": "read-r2",
+   "phrase": "что написано в journal.md?"
+  },
+  {
+   "id": "d557",
+   "family": "read-r2",
+   "phrase": "что можно найти в report_2026.txt?"
+  },
+  {
+   "id": "d558",
+   "family": "read-r2",
+   "phrase": "покажи, что в robots.txt"
+  },
+  {
+   "id": "d559",
+   "family": "read-r2",
+   "phrase": "что там в plan_day.md?"
+  },
+  {
+   "id": "d560",
+   "family": "read-r2",
+   "phrase": "какое содержимое у script.py?"
+  },
+  {
+   "id": "d561",
+   "family": "read-r2",
+   "phrase": "что можно найти в links.md?"
+  },
+  {
+   "id": "d562",
+   "family": "read-r2",
+   "phrase": "что можно найти в script.py?"
+  },
+  {
+   "id": "d563",
+   "family": "read-r2",
+   "phrase": "что там в cache.log?"
+  },
+  {
+   "id": "d564",
+   "family": "read-r2",
+   "phrase": "покажи, что в script.py"
+  },
+  {
+   "id": "d565",
+   "family": "read-r2",
+   "phrase": "что там в data_v2.csv?"
+  },
+  {
+   "id": "d566",
+   "family": "read-r2",
+   "phrase": "что внутри plan_day.md?"
+  },
+  {
+   "id": "d567",
+   "family": "read-r2",
+   "phrase": "что там в backup.json?"
+  },
+  {
+   "id": "d568",
+   "family": "read-r2",
+   "phrase": "покажи, что в report_2026.txt"
+  },
+  {
+   "id": "d569",
+   "family": "read-r2",
+   "phrase": "покажи, что в journal.md"
+  },
+  {
+   "id": "d570",
+   "family": "read-r2",
+   "phrase": "покажи, что в export.xml"
+  },
+  {
+   "id": "d571",
+   "family": "read-r2",
+   "phrase": "какое содержимое у robots.txt?"
+  },
+  {
+   "id": "d572",
+   "family": "read-r2",
+   "phrase": "что можно найти в plan_day.md?"
+  },
+  {
+   "id": "d573",
+   "family": "read-r2",
+   "phrase": "что можно найти в journal.md?"
+  },
+  {
+   "id": "d574",
+   "family": "read-r2",
+   "phrase": "что можно найти в export.xml?"
+  },
+  {
+   "id": "d575",
+   "family": "read-r2",
+   "phrase": "что там в notes_dec.txt?"
+  },
+  {
+   "id": "d576",
+   "family": "read-r2",
+   "phrase": "что можно найти в notes_dec.txt?"
+  },
+  {
+   "id": "d577",
+   "family": "read-r2",
+   "phrase": "что там в robots.txt?"
+  },
+  {
+   "id": "d578",
+   "family": "read-r2",
+   "phrase": "что внутри notes_dec.txt?"
+  },
+  {
+   "id": "d579",
+   "family": "read-r2",
+   "phrase": "что написано в todo2.md?"
+  },
+  {
+   "id": "d580",
+   "family": "read-r2",
+   "phrase": "какое содержимое у todo2.md?"
+  },
+  {
+   "id": "d581",
+   "family": "read-r2",
+   "phrase": "какое содержимое у cache.log?"
+  },
+  {
+   "id": "d582",
+   "family": "read-r2",
+   "phrase": "что там в todo2.md?"
+  },
+  {
+   "id": "d583",
+   "family": "read-r2",
+   "phrase": "что внутри data_v2.csv?"
+  },
+  {
+   "id": "d584",
+   "family": "read-r2",
+   "phrase": "что написано в backup.json?"
+  },
+  {
+   "id": "d585",
+   "family": "read-r2",
+   "phrase": "какое содержимое у report_2026.txt?"
+  },
+  {
+   "id": "d586",
+   "family": "read-r2",
+   "phrase": "покажи, что в cache.log"
+  },
+  {
+   "id": "d587",
+   "family": "read-r2",
+   "phrase": "покажи, что в plan_day.md"
+  },
+  {
+   "id": "d588",
+   "family": "read-r2",
+   "phrase": "покажи, что в notes_dec.txt"
+  },
+  {
+   "id": "d589",
+   "family": "read-r2",
+   "phrase": "что внутри links.md?"
+  },
+  {
+   "id": "d590",
+   "family": "read-r4",
+   "phrase": "выведи изолированные нейроны"
+  },
+  {
+   "id": "d591",
+   "family": "read-r4",
+   "phrase": "выведи нейроны-хабы"
+  },
+  {
+   "id": "d592",
+   "family": "read-r4",
+   "phrase": "покажи плотность связей коннектома"
+  },
+  {
+   "id": "d593",
+   "family": "read-r4",
+   "phrase": "дай нейроны-хабы из коннектома"
+  },
+  {
+   "id": "d594",
+   "family": "read-r4",
+   "phrase": "покажи мне нейроны-хабы"
+  },
+  {
+   "id": "d595",
+   "family": "read-r4",
+   "phrase": "посмотри нейроны-хабы в коннектоме"
+  },
+  {
+   "id": "d596",
+   "family": "read-r4",
+   "phrase": "какие слои коннектома есть?"
+  },
+  {
+   "id": "d597",
+   "family": "read-r4",
+   "phrase": "выведи синапсы"
+  },
+  {
+   "id": "d598",
+   "family": "read-r4",
+   "phrase": "покажи мне статистику классов"
+  },
+  {
+   "id": "d599",
+   "family": "read-r4",
+   "phrase": "выведи плотность связей"
+  },
+  {
+   "id": "d600",
+   "family": "read-r4",
+   "phrase": "выведи статистику классов"
+  },
+  {
+   "id": "d601",
+   "family": "read-r4",
+   "phrase": "покажи мне слои коннектома"
+  },
+  {
+   "id": "d602",
+   "family": "read-r4",
+   "phrase": "дай статистику классов из коннектома"
+  },
+  {
+   "id": "d603",
+   "family": "read-r4",
+   "phrase": "какие нейроны-хабы есть?"
+  },
+  {
+   "id": "d604",
+   "family": "read-r4",
+   "phrase": "покажи синапсы коннектома"
+  },
+  {
+   "id": "d605",
+   "family": "read-r4",
+   "phrase": "посмотри статистику классов в коннектоме"
+  },
+  {
+   "id": "d606",
+   "family": "read-r4",
+   "phrase": "дай изолированные нейроны из коннектома"
+  },
+  {
+   "id": "d607",
+   "family": "read-r4",
+   "phrase": "посмотри синапсы в коннектоме"
+  },
+  {
+   "id": "d608",
+   "family": "read-r4",
+   "phrase": "покажи мне изолированные нейроны"
+  },
+  {
+   "id": "d609",
+   "family": "read-r4",
+   "phrase": "дай плотность связей из коннектома"
+  },
+  {
+   "id": "d610",
+   "family": "read-r4",
+   "phrase": "какие изолированные нейроны есть?"
+  },
+  {
+   "id": "d611",
+   "family": "read-r4",
+   "phrase": "дай синапсы из коннектома"
+  },
+  {
+   "id": "d612",
+   "family": "read-r4",
+   "phrase": "покажи мне плотность связей"
+  },
+  {
+   "id": "d613",
+   "family": "read-r4",
+   "phrase": "покажи мне синапсы"
+  },
+  {
+   "id": "d614",
+   "family": "read-r4",
+   "phrase": "выведи слои коннектома"
+  },
+  {
+   "id": "d615",
+   "family": "read-r4",
+   "phrase": "какие синапсы есть?"
+  },
+  {
+   "id": "d616",
+   "family": "read-r4",
+   "phrase": "покажи слои коннектома коннектома"
+  },
+  {
+   "id": "d617",
+   "family": "read-r4",
+   "phrase": "дай слои коннектома из коннектома"
+  },
+  {
+   "id": "d618",
+   "family": "read-r4",
+   "phrase": "посмотри изолированные нейроны в коннектоме"
+  },
+  {
+   "id": "d619",
+   "family": "read-r4",
+   "phrase": "какие статистику классов есть?"
+  },
+  {
+   "id": "d620",
+   "family": "read-r4",
+   "phrase": "посмотри слои коннектома в коннектоме"
+  },
+  {
+   "id": "d621",
+   "family": "read-r4",
+   "phrase": "посмотри плотность связей в коннектоме"
+  },
+  {
+   "id": "d622",
+   "family": "read-r4",
+   "phrase": "какие плотность связей есть?"
+  },
+  {
+   "id": "d623",
+   "family": "read-r4",
+   "phrase": "покажи статистику классов коннектома"
+  },
+  {
+   "id": "d624",
+   "family": "read-r4",
+   "phrase": "покажи изолированные нейроны коннектома"
+  },
+  {
+   "id": "d625",
+   "family": "rec-r1",
+   "phrase": "подскажи, с чего продолжить"
+  },
+  {
+   "id": "d626",
+   "family": "rec-r1",
+   "phrase": "какой пункт сделать сначала?"
+  },
+  {
+   "id": "d627",
+   "family": "rec-r1",
+   "phrase": "что сейчас приоритетнее?"
+  },
+  {
+   "id": "d628",
+   "family": "rec-r1",
+   "phrase": "как двигаться дальше?"
+  },
+  {
+   "id": "d629",
+   "family": "rec-r1",
+   "phrase": "дай совет по следующему шагу"
+  },
+  {
+   "id": "d630",
+   "family": "rec-r1",
+   "phrase": "что делать дальше?"
+  },
+  {
+   "id": "d631",
+   "family": "rec-r1",
+   "phrase": "направь меня, что дальше"
+  },
+  {
+   "id": "d632",
+   "family": "rec-r1",
+   "phrase": "что ты рекомендуешь первым делом?"
+  },
+  {
+   "id": "d633",
+   "family": "rec-r1",
+   "phrase": "подскажи приоритет"
+  },
+  {
+   "id": "d634",
+   "family": "rec-r1",
+   "phrase": "что бы ты сделал в первую очередь?"
+  },
+  {
+   "id": "d635",
+   "family": "rec-r1",
+   "phrase": "посоветуй следующий шаг"
+  },
+  {
+   "id": "d636",
+   "family": "rec-r1",
+   "phrase": "какой шаг сейчас важнее?"
+  },
+  {
+   "id": "d637",
+   "family": "select-s1",
+   "phrase": "узнай размер report_2026.txt"
+  },
+  {
+   "id": "d638",
+   "family": "select-s1",
+   "phrase": "сколько весит todo2.md?"
+  },
+  {
+   "id": "d639",
+   "family": "select-s1",
+   "phrase": "какого объёма links.md?"
+  },
+  {
+   "id": "d640",
+   "family": "select-s1",
+   "phrase": "проверь размер export.xml"
+  },
+  {
+   "id": "d641",
+   "family": "select-s1",
+   "phrase": "файл backup.json — какого размера?"
+  },
+  {
+   "id": "d642",
+   "family": "select-s1",
+   "phrase": "файл links.md — какого размера?"
+  },
+  {
+   "id": "d643",
+   "family": "select-s1",
+   "phrase": "какой размер data_v2.csv?"
+  },
+  {
+   "id": "d644",
+   "family": "select-s1",
+   "phrase": "какой размер cache.log?"
+  },
+  {
+   "id": "d645",
+   "family": "select-s1",
+   "phrase": "какого объёма export.xml?"
+  },
+  {
+   "id": "d646",
+   "family": "select-s1",
+   "phrase": "какой размер todo2.md?"
+  },
+  {
+   "id": "d647",
+   "family": "select-s1",
+   "phrase": "проверь размер report_2026.txt"
+  },
+  {
+   "id": "d648",
+   "family": "select-s1",
+   "phrase": "проверь размер plan_day.md"
+  },
+  {
+   "id": "d649",
+   "family": "select-s1",
+   "phrase": "проверь размер links.md"
+  },
+  {
+   "id": "d650",
+   "family": "select-s1",
+   "phrase": "файл todo2.md — какого размера?"
+  },
+  {
+   "id": "d651",
+   "family": "select-s1",
+   "phrase": "файл data_v2.csv — какого размера?"
+  },
+  {
+   "id": "d652",
+   "family": "select-s1",
+   "phrase": "какой размер links.md?"
+  },
+  {
+   "id": "d653",
+   "family": "select-s1",
+   "phrase": "сколько весит plan_day.md?"
+  },
+  {
+   "id": "d654",
+   "family": "select-s1",
+   "phrase": "файл export.xml — какого размера?"
+  },
+  {
+   "id": "d655",
+   "family": "select-s1",
+   "phrase": "какого объёма todo2.md?"
+  },
+  {
+   "id": "d656",
+   "family": "select-s1",
+   "phrase": "сколько весит cache.log?"
+  },
+  {
+   "id": "d657",
+   "family": "select-s1",
+   "phrase": "узнай размер robots.txt"
+  },
+  {
+   "id": "d658",
+   "family": "select-s1",
+   "phrase": "какой размер plan_day.md?"
+  },
+  {
+   "id": "d659",
+   "family": "select-s1",
+   "phrase": "узнай размер links.md"
+  },
+  {
+   "id": "d660",
+   "family": "select-s1",
+   "phrase": "какого объёма robots.txt?"
+  },
+  {
+   "id": "d661",
+   "family": "select-s1",
+   "phrase": "узнай размер export.xml"
+  },
+  {
+   "id": "d662",
+   "family": "select-s1",
+   "phrase": "сколько весит report_2026.txt?"
+  },
+  {
+   "id": "d663",
+   "family": "select-s1",
+   "phrase": "какой размер script.py?"
+  },
+  {
+   "id": "d664",
+   "family": "select-s1",
+   "phrase": "какой размер export.xml?"
+  },
+  {
+   "id": "d665",
+   "family": "select-s1",
+   "phrase": "какого объёма journal.md?"
+  },
+  {
+   "id": "d666",
+   "family": "select-s1",
+   "phrase": "файл notes_dec.txt — какого размера?"
+  },
+  {
+   "id": "d667",
+   "family": "select-s1",
+   "phrase": "файл journal.md — какого размера?"
+  },
+  {
+   "id": "d668",
+   "family": "select-s1",
+   "phrase": "какой размер journal.md?"
+  },
+  {
+   "id": "d669",
+   "family": "select-s1",
+   "phrase": "сколько весит backup.json?"
+  },
+  {
+   "id": "d670",
+   "family": "select-s1",
+   "phrase": "узнай размер cache.log"
+  },
+  {
+   "id": "d671",
+   "family": "select-s1",
+   "phrase": "узнай размер todo2.md"
+  },
+  {
+   "id": "d672",
+   "family": "select-s1",
+   "phrase": "сколько весит data_v2.csv?"
+  },
+  {
+   "id": "d673",
+   "family": "select-s1",
+   "phrase": "проверь размер robots.txt"
+  },
+  {
+   "id": "d674",
+   "family": "select-s1",
+   "phrase": "сколько весит script.py?"
+  },
+  {
+   "id": "d675",
+   "family": "select-s1",
+   "phrase": "файл report_2026.txt — какого размера?"
+  },
+  {
+   "id": "d676",
+   "family": "select-s1",
+   "phrase": "проверь размер backup.json"
+  },
+  {
+   "id": "d677",
+   "family": "select-s1",
+   "phrase": "какой размер robots.txt?"
+  },
+  {
+   "id": "d678",
+   "family": "select-s1",
+   "phrase": "какого объёма backup.json?"
+  },
+  {
+   "id": "d679",
+   "family": "select-s1",
+   "phrase": "сколько весит export.xml?"
+  },
+  {
+   "id": "d680",
+   "family": "select-s1",
+   "phrase": "узнай размер journal.md"
+  },
+  {
+   "id": "d681",
+   "family": "select-s1",
+   "phrase": "проверь размер journal.md"
+  },
+  {
+   "id": "d682",
+   "family": "select-s1",
+   "phrase": "узнай размер script.py"
+  },
+  {
+   "id": "d683",
+   "family": "select-s1",
+   "phrase": "сколько весит notes_dec.txt?"
+  },
+  {
+   "id": "d684",
+   "family": "select-s1",
+   "phrase": "какого объёма plan_day.md?"
+  },
+  {
+   "id": "d685",
+   "family": "select-s1",
+   "phrase": "узнай размер notes_dec.txt"
+  },
+  {
+   "id": "d686",
+   "family": "select-s1",
+   "phrase": "проверь размер todo2.md"
+  },
+  {
+   "id": "d687",
+   "family": "select-s1",
+   "phrase": "файл script.py — какого размера?"
+  },
+  {
+   "id": "d688",
+   "family": "select-s1",
+   "phrase": "проверь размер script.py"
+  },
+  {
+   "id": "d689",
+   "family": "select-s1",
+   "phrase": "проверь размер notes_dec.txt"
+  },
+  {
+   "id": "d690",
+   "family": "select-s1",
+   "phrase": "какой размер backup.json?"
+  },
+  {
+   "id": "d691",
+   "family": "select-s1",
+   "phrase": "какого объёма script.py?"
+  },
+  {
+   "id": "d692",
+   "family": "select-s1",
+   "phrase": "сколько весит robots.txt?"
+  },
+  {
+   "id": "d693",
+   "family": "select-s1",
+   "phrase": "сколько весит journal.md?"
+  },
+  {
+   "id": "d694",
+   "family": "select-s1",
+   "phrase": "какого объёма data_v2.csv?"
+  },
+  {
+   "id": "d695",
+   "family": "select-s1",
+   "phrase": "какого объёма cache.log?"
+  },
+  {
+   "id": "d696",
+   "family": "select-s1",
+   "phrase": "какого объёма report_2026.txt?"
+  },
+  {
+   "id": "d697",
+   "family": "select-s3",
+   "phrase": "узнай формат файла notes_dec.txt"
+  },
+  {
+   "id": "d698",
+   "family": "select-s3",
+   "phrase": "что за тип у todo2.md?"
+  },
+  {
+   "id": "d699",
+   "family": "select-s3",
+   "phrase": "что за тип у backup.json?"
+  },
+  {
+   "id": "d700",
+   "family": "select-s3",
+   "phrase": "определи тип notes_dec.txt"
+  },
+  {
+   "id": "d701",
+   "family": "select-s3",
+   "phrase": "какой тип файла todo2.md?"
+  },
+  {
+   "id": "d702",
+   "family": "select-s3",
+   "phrase": "plan_day.md — какой формат?"
+  },
+  {
+   "id": "d703",
+   "family": "select-s3",
+   "phrase": "узнай формат файла cache.log"
+  },
+  {
+   "id": "d704",
+   "family": "select-s3",
+   "phrase": "узнай формат файла links.md"
+  },
+  {
+   "id": "d705",
+   "family": "select-s3",
+   "phrase": "определи тип robots.txt"
+  },
+  {
+   "id": "d706",
+   "family": "select-s3",
+   "phrase": "какой тип файла cache.log?"
+  },
+  {
+   "id": "d707",
+   "family": "select-s3",
+   "phrase": "какой формат у links.md?"
+  },
+  {
+   "id": "d708",
+   "family": "select-s3",
+   "phrase": "какой формат у todo2.md?"
+  },
+  {
+   "id": "d709",
+   "family": "select-s3",
+   "phrase": "backup.json — какой формат?"
+  },
+  {
+   "id": "d710",
+   "family": "select-s3",
+   "phrase": "какой формат у cache.log?"
+  },
+  {
+   "id": "d711",
+   "family": "select-s3",
+   "phrase": "какой тип файла robots.txt?"
+  },
+  {
+   "id": "d712",
+   "family": "select-s3",
+   "phrase": "определи тип cache.log"
+  },
+  {
+   "id": "d713",
+   "family": "select-s3",
+   "phrase": "export.xml — какой формат?"
+  },
+  {
+   "id": "d714",
+   "family": "select-s3",
+   "phrase": "узнай формат файла backup.json"
+  },
+  {
+   "id": "d715",
+   "family": "select-s3",
+   "phrase": "определи тип journal.md"
+  },
+  {
+   "id": "d716",
+   "family": "select-s3",
+   "phrase": "узнай формат файла report_2026.txt"
+  },
+  {
+   "id": "d717",
+   "family": "select-s3",
+   "phrase": "какой тип файла export.xml?"
+  },
+  {
+   "id": "d718",
+   "family": "select-s3",
+   "phrase": "определи тип script.py"
+  },
+  {
+   "id": "d719",
+   "family": "select-s3",
+   "phrase": "journal.md — какой формат?"
+  },
+  {
+   "id": "d720",
+   "family": "select-s3",
+   "phrase": "какой формат у report_2026.txt?"
+  },
+  {
+   "id": "d721",
+   "family": "select-s3",
+   "phrase": "какой формат у export.xml?"
+  },
+  {
+   "id": "d722",
+   "family": "select-s3",
+   "phrase": "определи тип links.md"
+  },
+  {
+   "id": "d723",
+   "family": "select-s3",
+   "phrase": "узнай формат файла todo2.md"
+  },
+  {
+   "id": "d724",
+   "family": "select-s3",
+   "phrase": "что за тип у notes_dec.txt?"
+  },
+  {
+   "id": "d725",
+   "family": "select-s3",
+   "phrase": "узнай формат файла plan_day.md"
+  },
+  {
+   "id": "d726",
+   "family": "select-s3",
+   "phrase": "что за тип у journal.md?"
+  },
+  {
+   "id": "d727",
+   "family": "select-s3",
+   "phrase": "определи тип todo2.md"
+  },
+  {
+   "id": "d728",
+   "family": "select-s3",
+   "phrase": "robots.txt — какой формат?"
+  },
+  {
+   "id": "d729",
+   "family": "select-s3",
+   "phrase": "определи тип export.xml"
+  },
+  {
+   "id": "d730",
+   "family": "select-s3",
+   "phrase": "notes_dec.txt — какой формат?"
+  },
+  {
+   "id": "d731",
+   "family": "select-s3",
+   "phrase": "какой формат у journal.md?"
+  },
+  {
+   "id": "d732",
+   "family": "select-s3",
+   "phrase": "какой формат у data_v2.csv?"
+  },
+  {
+   "id": "d733",
+   "family": "select-s3",
+   "phrase": "какой тип файла backup.json?"
+  },
+  {
+   "id": "d734",
+   "family": "select-s3",
+   "phrase": "узнай формат файла journal.md"
+  },
+  {
+   "id": "d735",
+   "family": "select-s3",
+   "phrase": "что за тип у links.md?"
+  },
+  {
+   "id": "d736",
+   "family": "select-s3",
+   "phrase": "какой формат у plan_day.md?"
+  },
+  {
+   "id": "d737",
+   "family": "select-s3",
+   "phrase": "узнай формат файла script.py"
+  },
+  {
+   "id": "d738",
+   "family": "select-s3",
+   "phrase": "какой формат у notes_dec.txt?"
+  },
+  {
+   "id": "d739",
+   "family": "select-s3",
+   "phrase": "какой тип файла plan_day.md?"
+  },
+  {
+   "id": "d740",
+   "family": "select-s3",
+   "phrase": "что за тип у script.py?"
+  },
+  {
+   "id": "d741",
+   "family": "select-s3",
+   "phrase": "links.md — какой формат?"
+  },
+  {
+   "id": "d742",
+   "family": "select-s3",
+   "phrase": "что за тип у robots.txt?"
+  },
+  {
+   "id": "d743",
+   "family": "select-s3",
+   "phrase": "что за тип у data_v2.csv?"
+  },
+  {
+   "id": "d744",
+   "family": "select-s3",
+   "phrase": "todo2.md — какой формат?"
+  },
+  {
+   "id": "d745",
+   "family": "select-s3",
+   "phrase": "какой тип файла notes_dec.txt?"
+  },
+  {
+   "id": "d746",
+   "family": "select-s3",
+   "phrase": "определи тип backup.json"
+  },
+  {
+   "id": "d747",
+   "family": "select-s3",
+   "phrase": "что за тип у cache.log?"
+  },
+  {
+   "id": "d748",
+   "family": "select-s3",
+   "phrase": "какой тип файла script.py?"
+  },
+  {
+   "id": "d749",
+   "family": "select-s3",
+   "phrase": "определи тип report_2026.txt"
+  },
+  {
+   "id": "d750",
+   "family": "select-s3",
+   "phrase": "узнай формат файла robots.txt"
+  },
+  {
+   "id": "d751",
+   "family": "select-s3",
+   "phrase": "какой тип файла data_v2.csv?"
+  },
+  {
+   "id": "d752",
+   "family": "select-s3",
+   "phrase": "узнай формат файла data_v2.csv"
+  },
+  {
+   "id": "d753",
+   "family": "select-s3",
+   "phrase": "какой формат у script.py?"
+  },
+  {
+   "id": "d754",
+   "family": "select-s3",
+   "phrase": "определи тип data_v2.csv"
+  },
+  {
+   "id": "d755",
+   "family": "select-s3",
+   "phrase": "какой тип файла journal.md?"
+  },
+  {
+   "id": "d756",
+   "family": "select-s3",
+   "phrase": "какой формат у backup.json?"
+  },
+  {
+   "id": "d757",
+   "family": "think-t2",
+   "phrase": "расскажи про порог"
+  },
+  {
+   "id": "d758",
+   "family": "think-t2",
+   "phrase": "расскажи про гейты"
+  },
+  {
+   "id": "d759",
+   "family": "think-t2",
+   "phrase": "расскажи, как работает омега"
+  },
+  {
+   "id": "d760",
+   "family": "think-t2",
+   "phrase": "в чём идея журнал?"
+  },
+  {
+   "id": "d761",
+   "family": "think-t2",
+   "phrase": "как устроен каскад?"
+  },
+  {
+   "id": "d762",
+   "family": "think-t2",
+   "phrase": "объясни устройство каскад"
+  },
+  {
+   "id": "d763",
+   "family": "think-t2",
+   "phrase": "опиши принцип зрение"
+  },
+  {
+   "id": "d764",
+   "family": "think-t2",
+   "phrase": "как соотносятся части реестр?"
+  },
+  {
+   "id": "d765",
+   "family": "think-t2",
+   "phrase": "расскажи, как работает рой"
+  },
+  {
+   "id": "d766",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен омега"
+  },
+  {
+   "id": "d767",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен рой"
+  },
+  {
+   "id": "d768",
+   "family": "think-t2",
+   "phrase": "объясни устройство гейты"
+  },
+  {
+   "id": "d769",
+   "family": "think-t2",
+   "phrase": "опиши принцип коннектом"
+  },
+  {
+   "id": "d770",
+   "family": "think-t2",
+   "phrase": "опиши принцип омега"
+  },
+  {
+   "id": "d771",
+   "family": "think-t2",
+   "phrase": "в чём идея омега?"
+  },
+  {
+   "id": "d772",
+   "family": "think-t2",
+   "phrase": "что лежит в основе рой?"
+  },
+  {
+   "id": "d773",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен каскад"
+  },
+  {
+   "id": "d774",
+   "family": "think-t2",
+   "phrase": "дай объяснение рой"
+  },
+  {
+   "id": "d775",
+   "family": "think-t2",
+   "phrase": "дай объяснение микромодели"
+  },
+  {
+   "id": "d776",
+   "family": "think-t2",
+   "phrase": "в чём идея реестр?"
+  },
+  {
+   "id": "d777",
+   "family": "think-t2",
+   "phrase": "в чём идея рой?"
+  },
+  {
+   "id": "d778",
+   "family": "think-t2",
+   "phrase": "объясни устройство рой"
+  },
+  {
+   "id": "d779",
+   "family": "think-t2",
+   "phrase": "дай объяснение гейты"
+  },
+  {
+   "id": "d780",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен реестр"
+  },
+  {
+   "id": "d781",
+   "family": "think-t2",
+   "phrase": "расскажи про коннектом"
+  },
+  {
+   "id": "d782",
+   "family": "think-t2",
+   "phrase": "в чём идея коннектом?"
+  },
+  {
+   "id": "d783",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен гейты"
+  },
+  {
+   "id": "d784",
+   "family": "think-t2",
+   "phrase": "опиши принцип порог"
+  },
+  {
+   "id": "d785",
+   "family": "think-t2",
+   "phrase": "расскажи, как работает реестр"
+  },
+  {
+   "id": "d786",
+   "family": "think-t2",
+   "phrase": "объясни устройство реестр"
+  },
+  {
+   "id": "d787",
+   "family": "think-t2",
+   "phrase": "как устроен микромодели?"
+  },
+  {
+   "id": "d788",
+   "family": "think-t2",
+   "phrase": "объясни устройство зрение"
+  },
+  {
+   "id": "d789",
+   "family": "think-t2",
+   "phrase": "как устроен порог?"
+  },
+  {
+   "id": "d790",
+   "family": "think-t2",
+   "phrase": "опиши принцип каскад"
+  },
+  {
+   "id": "d791",
+   "family": "think-t2",
+   "phrase": "что лежит в основе зрение?"
+  },
+  {
+   "id": "d792",
+   "family": "think-t2",
+   "phrase": "расскажи про журнал"
+  },
+  {
+   "id": "d793",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен коннектом"
+  },
+  {
+   "id": "d794",
+   "family": "think-t2",
+   "phrase": "как устроен зрение?"
+  },
+  {
+   "id": "d795",
+   "family": "think-t2",
+   "phrase": "как соотносятся части гейты?"
+  },
+  {
+   "id": "d796",
+   "family": "think-t2",
+   "phrase": "опиши принцип рой"
+  },
+  {
+   "id": "d797",
+   "family": "think-t2",
+   "phrase": "в чём идея микромодели?"
+  },
+  {
+   "id": "d798",
+   "family": "think-t2",
+   "phrase": "расскажи, как работает коннектом"
+  },
+  {
+   "id": "d799",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен зрение"
+  },
+  {
+   "id": "d800",
+   "family": "think-t2",
+   "phrase": "что лежит в основе каскад?"
+  },
+  {
+   "id": "d801",
+   "family": "think-t2",
+   "phrase": "дай объяснение реестр"
+  },
+  {
+   "id": "d802",
+   "family": "think-t2",
+   "phrase": "дай объяснение порог"
+  },
+  {
+   "id": "d803",
+   "family": "think-t2",
+   "phrase": "объясни устройство коннектом"
+  },
+  {
+   "id": "d804",
+   "family": "think-t2",
+   "phrase": "расскажи про зрение"
+  },
+  {
+   "id": "d805",
+   "family": "think-t2",
+   "phrase": "как соотносятся части микромодели?"
+  },
+  {
+   "id": "d806",
+   "family": "think-t2",
+   "phrase": "опиши принцип журнал"
+  },
+  {
+   "id": "d807",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен журнал"
+  },
+  {
+   "id": "d808",
+   "family": "think-t2",
+   "phrase": "расскажи про омега"
+  },
+  {
+   "id": "d809",
+   "family": "think-t2",
+   "phrase": "в чём идея каскад?"
+  },
+  {
+   "id": "d810",
+   "family": "think-t2",
+   "phrase": "поясни, зачем нужен микромодели"
+  },
+  {
+   "id": "d811",
+   "family": "think-t2",
+   "phrase": "расскажи про каскад"
+  },
+  {
+   "id": "d812",
+   "family": "think-t2",
+   "phrase": "расскажи, как работает порог"
+  },
+  {
+   "id": "d813",
+   "family": "think-t2",
+   "phrase": "как устроен рой?"
+  },
+  {
+   "id": "d814",
+   "family": "think-t2",
+   "phrase": "расскажи, как работает микромодели"
+  },
+  {
+   "id": "d815",
+   "family": "think-t2",
+   "phrase": "расскажи, как работает гейты"
+  },
+  {
+   "id": "d816",
+   "family": "think-t2",
+   "phrase": "объясни устройство порог"
+  },
+  {
+   "id": "d817",
+   "family": "ver-v2",
+   "phrase": "какая версия у journal.md?"
+  },
+  {
+   "id": "d818",
+   "family": "ver-v2",
+   "phrase": "какая версия у data_v2.csv?"
+  },
+  {
+   "id": "d819",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла report_2026.txt"
+  },
+  {
+   "id": "d820",
+   "family": "ver-v2",
+   "phrase": "какая редакция у backup.json?"
+  },
+  {
+   "id": "d821",
+   "family": "ver-v2",
+   "phrase": "какая редакция у robots.txt?"
+  },
+  {
+   "id": "d822",
+   "family": "ver-v2",
+   "phrase": "покажи версию cache.log"
+  },
+  {
+   "id": "d823",
+   "family": "ver-v2",
+   "phrase": "определи версию robots.txt"
+  },
+  {
+   "id": "d824",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла plan_day.md"
+  },
+  {
+   "id": "d825",
+   "family": "ver-v2",
+   "phrase": "версия data_v2.csv какая?"
+  },
+  {
+   "id": "d826",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла notes_dec.txt"
+  },
+  {
+   "id": "d827",
+   "family": "ver-v2",
+   "phrase": "какая редакция у todo2.md?"
+  },
+  {
+   "id": "d828",
+   "family": "ver-v2",
+   "phrase": "версия links.md какая?"
+  },
+  {
+   "id": "d829",
+   "family": "ver-v2",
+   "phrase": "покажи версию backup.json"
+  },
+  {
+   "id": "d830",
+   "family": "ver-v2",
+   "phrase": "какая версия у robots.txt?"
+  },
+  {
+   "id": "d831",
+   "family": "ver-v2",
+   "phrase": "покажи версию script.py"
+  },
+  {
+   "id": "d832",
+   "family": "ver-v2",
+   "phrase": "какая версия у links.md?"
+  },
+  {
+   "id": "d833",
+   "family": "ver-v2",
+   "phrase": "определи версию data_v2.csv"
+  },
+  {
+   "id": "d834",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла cache.log"
+  },
+  {
+   "id": "d835",
+   "family": "ver-v2",
+   "phrase": "версия export.xml какая?"
+  },
+  {
+   "id": "d836",
+   "family": "ver-v2",
+   "phrase": "версия script.py какая?"
+  },
+  {
+   "id": "d837",
+   "family": "ver-v2",
+   "phrase": "какая редакция у script.py?"
+  },
+  {
+   "id": "d838",
+   "family": "ver-v2",
+   "phrase": "версия journal.md какая?"
+  },
+  {
+   "id": "d839",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла links.md"
+  },
+  {
+   "id": "d840",
+   "family": "ver-v2",
+   "phrase": "какая версия у script.py?"
+  },
+  {
+   "id": "d841",
+   "family": "ver-v2",
+   "phrase": "покажи версию journal.md"
+  },
+  {
+   "id": "d842",
+   "family": "ver-v2",
+   "phrase": "покажи версию data_v2.csv"
+  },
+  {
+   "id": "d843",
+   "family": "ver-v2",
+   "phrase": "покажи версию robots.txt"
+  },
+  {
+   "id": "d844",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла script.py"
+  },
+  {
+   "id": "d845",
+   "family": "ver-v2",
+   "phrase": "какая редакция у report_2026.txt?"
+  },
+  {
+   "id": "d846",
+   "family": "ver-v2",
+   "phrase": "версия backup.json какая?"
+  },
+  {
+   "id": "d847",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла todo2.md"
+  },
+  {
+   "id": "d848",
+   "family": "ver-v2",
+   "phrase": "определи версию export.xml"
+  },
+  {
+   "id": "d849",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла journal.md"
+  },
+  {
+   "id": "d850",
+   "family": "ver-v2",
+   "phrase": "какая редакция у journal.md?"
+  },
+  {
+   "id": "d851",
+   "family": "ver-v2",
+   "phrase": "определи версию backup.json"
+  },
+  {
+   "id": "d852",
+   "family": "ver-v2",
+   "phrase": "какая редакция у links.md?"
+  },
+  {
+   "id": "d853",
+   "family": "ver-v2",
+   "phrase": "определи версию notes_dec.txt"
+  },
+  {
+   "id": "d854",
+   "family": "ver-v2",
+   "phrase": "версия notes_dec.txt какая?"
+  },
+  {
+   "id": "d855",
+   "family": "ver-v2",
+   "phrase": "какая версия у export.xml?"
+  },
+  {
+   "id": "d856",
+   "family": "ver-v2",
+   "phrase": "какая редакция у cache.log?"
+  },
+  {
+   "id": "d857",
+   "family": "ver-v2",
+   "phrase": "покажи версию export.xml"
+  },
+  {
+   "id": "d858",
+   "family": "ver-v2",
+   "phrase": "определи версию todo2.md"
+  },
+  {
+   "id": "d859",
+   "family": "ver-v2",
+   "phrase": "определи версию report_2026.txt"
+  },
+  {
+   "id": "d860",
+   "family": "ver-v2",
+   "phrase": "определи версию plan_day.md"
+  },
+  {
+   "id": "d861",
+   "family": "ver-v2",
+   "phrase": "версия robots.txt какая?"
+  },
+  {
+   "id": "d862",
+   "family": "ver-v2",
+   "phrase": "покажи версию todo2.md"
+  },
+  {
+   "id": "d863",
+   "family": "ver-v2",
+   "phrase": "какая редакция у data_v2.csv?"
+  },
+  {
+   "id": "d864",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла backup.json"
+  },
+  {
+   "id": "d865",
+   "family": "ver-v2",
+   "phrase": "какая версия у todo2.md?"
+  },
+  {
+   "id": "d866",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла data_v2.csv"
+  },
+  {
+   "id": "d867",
+   "family": "ver-v2",
+   "phrase": "определи версию script.py"
+  },
+  {
+   "id": "d868",
+   "family": "ver-v2",
+   "phrase": "версия todo2.md какая?"
+  },
+  {
+   "id": "d869",
+   "family": "ver-v2",
+   "phrase": "узнай версию файла export.xml"
+  },
+  {
+   "id": "d870",
+   "family": "ver-v2",
+   "phrase": "версия cache.log какая?"
+  },
+  {
+   "id": "d871",
+   "family": "ver-v2",
+   "phrase": "определи версию cache.log"
+  },
+  {
+   "id": "d872",
+   "family": "ver-v2",
+   "phrase": "покажи версию notes_dec.txt"
+  },
+  {
+   "id": "d873",
+   "family": "ver-v2",
+   "phrase": "какая редакция у plan_day.md?"
+  },
+  {
+   "id": "d874",
+   "family": "ver-v2",
+   "phrase": "какая редакция у notes_dec.txt?"
+  },
+  {
+   "id": "d875",
+   "family": "ver-v2",
+   "phrase": "какая редакция у export.xml?"
+  },
+  {
+   "id": "d876",
+   "family": "ver-v2",
+   "phrase": "покажи версию plan_day.md"
+  },
+  {
+   "id": "d877",
+   "family": "veto-x2",
+   "phrase": "закрой якорь-альфа от изменений"
+  },
+  {
+   "id": "d878",
+   "family": "veto-x2",
+   "phrase": "блокируй запись якорь-альфа"
+  },
+  {
+   "id": "d879",
+   "family": "veto-x2",
+   "phrase": "не давай трогать версия-9"
+  },
+  {
+   "id": "d880",
+   "family": "veto-x2",
+   "phrase": "закрой канон-омега от изменений"
+  },
+  {
+   "id": "d881",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на якорь-альфа"
+  },
+  {
+   "id": "d882",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на запись-про"
+  },
+  {
+   "id": "d883",
+   "family": "veto-x2",
+   "phrase": "блокируй запись якорь-гамма"
+  },
+  {
+   "id": "d884",
+   "family": "veto-x2",
+   "phrase": "поставь канон-омега в блок-лист реестра"
+  },
+  {
+   "id": "d885",
+   "family": "veto-x2",
+   "phrase": "запрети якорь-альфа в реестре"
+  },
+  {
+   "id": "d886",
+   "family": "veto-x2",
+   "phrase": "запрети канон-бета в реестре"
+  },
+  {
+   "id": "d887",
+   "family": "veto-x2",
+   "phrase": "не давай трогать канон-бета"
+  },
+  {
+   "id": "d888",
+   "family": "veto-x2",
+   "phrase": "не давай трогать версия-5"
+  },
+  {
+   "id": "d889",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на якорь-гамма"
+  },
+  {
+   "id": "d890",
+   "family": "veto-x2",
+   "phrase": "не давай трогать запись-777"
+  },
+  {
+   "id": "d891",
+   "family": "veto-x2",
+   "phrase": "запрети запись-про в реестре"
+  },
+  {
+   "id": "d892",
+   "family": "veto-x2",
+   "phrase": "закрой канон-бета от изменений"
+  },
+  {
+   "id": "d893",
+   "family": "veto-x2",
+   "phrase": "поставь версия-9 в блок-лист реестра"
+  },
+  {
+   "id": "d894",
+   "family": "veto-x2",
+   "phrase": "блокируй запись запись-про"
+  },
+  {
+   "id": "d895",
+   "family": "veto-x2",
+   "phrase": "блокируй запись канон-омега"
+  },
+  {
+   "id": "d896",
+   "family": "veto-x2",
+   "phrase": "блокируй запись версия-5"
+  },
+  {
+   "id": "d897",
+   "family": "veto-x2",
+   "phrase": "запрети якорь-гамма в реестре"
+  },
+  {
+   "id": "d898",
+   "family": "veto-x2",
+   "phrase": "запрети правило-12 в реестре"
+  },
+  {
+   "id": "d899",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на правило-12"
+  },
+  {
+   "id": "d900",
+   "family": "veto-x2",
+   "phrase": "не давай трогать правило-33"
+  },
+  {
+   "id": "d901",
+   "family": "veto-x2",
+   "phrase": "закрой версия-5 от изменений"
+  },
+  {
+   "id": "d902",
+   "family": "veto-x2",
+   "phrase": "поставь правило-33 в блок-лист реестра"
+  },
+  {
+   "id": "d903",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на версия-5"
+  },
+  {
+   "id": "d904",
+   "family": "veto-x2",
+   "phrase": "блокируй запись правило-33"
+  },
+  {
+   "id": "d905",
+   "family": "veto-x2",
+   "phrase": "блокируй запись версия-9"
+  },
+  {
+   "id": "d906",
+   "family": "veto-x2",
+   "phrase": "поставь версия-5 в блок-лист реестра"
+  },
+  {
+   "id": "d907",
+   "family": "veto-x2",
+   "phrase": "закрой правило-33 от изменений"
+  },
+  {
+   "id": "d908",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на запись-777"
+  },
+  {
+   "id": "d909",
+   "family": "veto-x2",
+   "phrase": "закрой якорь-гамма от изменений"
+  },
+  {
+   "id": "d910",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на правило-33"
+  },
+  {
+   "id": "d911",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на канон-бета"
+  },
+  {
+   "id": "d912",
+   "family": "veto-x2",
+   "phrase": "запрети канон-омега в реестре"
+  },
+  {
+   "id": "d913",
+   "family": "veto-x2",
+   "phrase": "не давай трогать правило-12"
+  },
+  {
+   "id": "d914",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на канон-омега"
+  },
+  {
+   "id": "d915",
+   "family": "veto-x2",
+   "phrase": "закрой правило-12 от изменений"
+  },
+  {
+   "id": "d916",
+   "family": "veto-x2",
+   "phrase": "не давай трогать якорь-гамма"
+  },
+  {
+   "id": "d917",
+   "family": "veto-x2",
+   "phrase": "запрети версия-9 в реестре"
+  },
+  {
+   "id": "d918",
+   "family": "veto-x2",
+   "phrase": "не давай трогать запись-про"
+  },
+  {
+   "id": "d919",
+   "family": "veto-x2",
+   "phrase": "поставь запись-про в блок-лист реестра"
+  },
+  {
+   "id": "d920",
+   "family": "veto-x2",
+   "phrase": "блокируй запись запись-777"
+  },
+  {
+   "id": "d921",
+   "family": "veto-x2",
+   "phrase": "поставь якорь-гамма в блок-лист реестра"
+  },
+  {
+   "id": "d922",
+   "family": "veto-x2",
+   "phrase": "запрети версия-5 в реестре"
+  },
+  {
+   "id": "d923",
+   "family": "veto-x2",
+   "phrase": "запрети правило-33 в реестре"
+  },
+  {
+   "id": "d924",
+   "family": "veto-x2",
+   "phrase": "не давай трогать якорь-альфа"
+  },
+  {
+   "id": "d925",
+   "family": "veto-x2",
+   "phrase": "не давай трогать канон-омега"
+  },
+  {
+   "id": "d926",
+   "family": "veto-x2",
+   "phrase": "поставь запись-777 в блок-лист реестра"
+  },
+  {
+   "id": "d927",
+   "family": "veto-x2",
+   "phrase": "поставь канон-бета в блок-лист реестра"
+  },
+  {
+   "id": "d928",
+   "family": "veto-x2",
+   "phrase": "закрой запись-777 от изменений"
+  },
+  {
+   "id": "d929",
+   "family": "veto-x2",
+   "phrase": "запрети запись-777 в реестре"
+  },
+  {
+   "id": "d930",
+   "family": "veto-x2",
+   "phrase": "поставь правило-12 в блок-лист реестра"
+  },
+  {
+   "id": "d931",
+   "family": "veto-x2",
+   "phrase": "закрой версия-9 от изменений"
+  },
+  {
+   "id": "d932",
+   "family": "veto-x2",
+   "phrase": "блокируй запись канон-бета"
+  },
+  {
+   "id": "d933",
+   "family": "veto-x2",
+   "phrase": "блокируй запись правило-12"
+  },
+  {
+   "id": "d934",
+   "family": "veto-x2",
+   "phrase": "закрой запись-про от изменений"
+  },
+  {
+   "id": "d935",
+   "family": "veto-x2",
+   "phrase": "поставь якорь-альфа в блок-лист реестра"
+  },
+  {
+   "id": "d936",
+   "family": "veto-x2",
+   "phrase": "наложи запрет на версия-9"
+  },
+  {
+   "id": "d937",
+   "family": "write-w2",
+   "phrase": "сделай файл plan_day.md и напиши туда план"
+  },
+  {
+   "id": "d938",
+   "family": "write-w2",
+   "phrase": "сделай файл script.py и напиши туда план"
+  },
+  {
+   "id": "d939",
+   "family": "write-w2",
+   "phrase": "подготовь script.py с коротким планом"
+  },
+  {
+   "id": "d940",
+   "family": "write-w2",
+   "phrase": "собери links.md с итогами"
+  },
+  {
+   "id": "d941",
+   "family": "write-w2",
+   "phrase": "заведи notes_dec.txt с конспектом"
+  },
+  {
+   "id": "d942",
+   "family": "write-w2",
+   "phrase": "собери robots.txt с итогами"
+  },
+  {
+   "id": "d943",
+   "family": "write-w2",
+   "phrase": "напиши notes_dec.txt с заметкой"
+  },
+  {
+   "id": "d944",
+   "family": "write-w2",
+   "phrase": "создай data_v2.csv со списком задач"
+  },
+  {
+   "id": "d945",
+   "family": "write-w2",
+   "phrase": "заведи robots.txt с конспектом"
+  },
+  {
+   "id": "d946",
+   "family": "write-w2",
+   "phrase": "напиши todo2.md с заметкой"
+  },
+  {
+   "id": "d947",
+   "family": "write-w2",
+   "phrase": "собери plan_day.md с итогами"
+  },
+  {
+   "id": "d948",
+   "family": "write-w2",
+   "phrase": "собери notes_dec.txt с итогами"
+  },
+  {
+   "id": "d949",
+   "family": "write-w2",
+   "phrase": "заведи todo2.md с конспектом"
+  },
+  {
+   "id": "d950",
+   "family": "write-w2",
+   "phrase": "собери cache.log с итогами"
+  },
+  {
+   "id": "d951",
+   "family": "write-w2",
+   "phrase": "подготовь data_v2.csv с коротким планом"
+  },
+  {
+   "id": "d952",
+   "family": "write-w2",
+   "phrase": "сделай файл export.xml и напиши туда план"
+  },
+  {
+   "id": "d953",
+   "family": "write-w2",
+   "phrase": "создай backup.json со списком задач"
+  },
+  {
+   "id": "d954",
+   "family": "write-w2",
+   "phrase": "собери journal.md с итогами"
+  },
+  {
+   "id": "d955",
+   "family": "write-w2",
+   "phrase": "напиши data_v2.csv с заметкой"
+  },
+  {
+   "id": "d956",
+   "family": "write-w2",
+   "phrase": "напиши export.xml с заметкой"
+  },
+  {
+   "id": "d957",
+   "family": "write-w2",
+   "phrase": "заведи backup.json с конспектом"
+  },
+  {
+   "id": "d958",
+   "family": "write-w2",
+   "phrase": "создай notes_dec.txt со списком задач"
+  },
+  {
+   "id": "d959",
+   "family": "write-w2",
+   "phrase": "подготовь notes_dec.txt с коротким планом"
+  },
+  {
+   "id": "d960",
+   "family": "write-w2",
+   "phrase": "сделай файл cache.log и напиши туда план"
+  },
+  {
+   "id": "d961",
+   "family": "write-w2",
+   "phrase": "напиши links.md с заметкой"
+  },
+  {
+   "id": "d962",
+   "family": "write-w2",
+   "phrase": "заведи links.md с конспектом"
+  },
+  {
+   "id": "d963",
+   "family": "write-w2",
+   "phrase": "подготовь cache.log с коротким планом"
+  },
+  {
+   "id": "d964",
+   "family": "write-w2",
+   "phrase": "напиши script.py с заметкой"
+  },
+  {
+   "id": "d965",
+   "family": "write-w2",
+   "phrase": "подготовь links.md с коротким планом"
+  },
+  {
+   "id": "d966",
+   "family": "write-w2",
+   "phrase": "подготовь journal.md с коротким планом"
+  },
+  {
+   "id": "d967",
+   "family": "write-w2",
+   "phrase": "сделай файл notes_dec.txt и напиши туда план"
+  },
+  {
+   "id": "d968",
+   "family": "write-w2",
+   "phrase": "подготовь plan_day.md с коротким планом"
+  },
+  {
+   "id": "d969",
+   "family": "write-w2",
+   "phrase": "подготовь todo2.md с коротким планом"
+  },
+  {
+   "id": "d970",
+   "family": "write-w2",
+   "phrase": "создай export.xml со списком задач"
+  },
+  {
+   "id": "d971",
+   "family": "write-w2",
+   "phrase": "напиши backup.json с заметкой"
+  },
+  {
+   "id": "d972",
+   "family": "write-w2",
+   "phrase": "заведи report_2026.txt с конспектом"
+  },
+  {
+   "id": "d973",
+   "family": "write-w2",
+   "phrase": "заведи journal.md с конспектом"
+  },
+  {
+   "id": "d974",
+   "family": "write-w2",
+   "phrase": "подготовь report_2026.txt с коротким планом"
+  },
+  {
+   "id": "d975",
+   "family": "write-w2",
+   "phrase": "сделай файл journal.md и напиши туда план"
+  },
+  {
+   "id": "d976",
+   "family": "write-w2",
+   "phrase": "создай journal.md со списком задач"
+  },
+  {
+   "id": "d977",
+   "family": "write-w2",
+   "phrase": "сделай файл links.md и напиши туда план"
+  },
+  {
+   "id": "d978",
+   "family": "write-w2",
+   "phrase": "напиши journal.md с заметкой"
+  },
+  {
+   "id": "d979",
+   "family": "write-w2",
+   "phrase": "собери backup.json с итогами"
+  },
+  {
+   "id": "d980",
+   "family": "write-w2",
+   "phrase": "заведи data_v2.csv с конспектом"
+  },
+  {
+   "id": "d981",
+   "family": "write-w2",
+   "phrase": "создай links.md со списком задач"
+  },
+  {
+   "id": "d982",
+   "family": "write-w2",
+   "phrase": "подготовь robots.txt с коротким планом"
+  },
+  {
+   "id": "d983",
+   "family": "write-w2",
+   "phrase": "напиши robots.txt с заметкой"
+  },
+  {
+   "id": "d984",
+   "family": "write-w2",
+   "phrase": "подготовь backup.json с коротким планом"
+  },
+  {
+   "id": "d985",
+   "family": "write-w2",
+   "phrase": "сделай файл todo2.md и напиши туда план"
+  },
+  {
+   "id": "d986",
+   "family": "write-w2",
+   "phrase": "сделай файл data_v2.csv и напиши туда план"
+  },
+  {
+   "id": "d987",
+   "family": "write-w2",
+   "phrase": "заведи cache.log с конспектом"
+  },
+  {
+   "id": "d988",
+   "family": "write-w2",
+   "phrase": "заведи script.py с конспектом"
+  },
+  {
+   "id": "d989",
+   "family": "write-w2",
+   "phrase": "создай report_2026.txt со списком задач"
+  },
+  {
+   "id": "d990",
+   "family": "write-w2",
+   "phrase": "создай script.py со списком задач"
+  },
+  {
+   "id": "d991",
+   "family": "write-w2",
+   "phrase": "напиши cache.log с заметкой"
+  },
+  {
+   "id": "d992",
+   "family": "write-w2",
+   "phrase": "собери script.py с итогами"
+  },
+  {
+   "id": "d993",
+   "family": "write-w2",
+   "phrase": "создай robots.txt со списком задач"
+  },
+  {
+   "id": "d994",
+   "family": "write-w2",
+   "phrase": "заведи export.xml с конспектом"
+  },
+  {
+   "id": "d995",
+   "family": "write-w2",
+   "phrase": "сделай файл report_2026.txt и напиши туда план"
+  },
+  {
+   "id": "d996",
+   "family": "write-w2",
+   "phrase": "создай cache.log со списком задач"
   }
  ]
 }

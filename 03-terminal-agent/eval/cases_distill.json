@@ -3,10 +3,10 @@
   "name": "distill-label",
   "labeled_by": "oneprovider/deepseek-v4.1-flash",
   "temperature": 0.0,
-  "calls": 11,
-  "prompt_tokens": 5779,
-  "completion_tokens": 10642,
-  "est_cost_usd": 0.000624,
+  "calls": 34,
+  "prompt_tokens": 14653,
+  "completion_tokens": 23378,
+  "est_cost_usd": 0.001445,
   "unparsed": []
  },
  "cases": [
@@ -3624,6 +3624,7354 @@
    "prompt": "покажи содержимое otchet.txt",
    "verbs": [
     "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d329",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй канон-бета в реестре как канон",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d330",
+   "family": "anchor-a1",
+   "prompt": "прикрепи якорь-гамма в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d331",
+   "family": "anchor-a1",
+   "prompt": "сделай запись якорь-альфа эталоном",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d332",
+   "family": "anchor-a1",
+   "prompt": "прикрепи канон-омега в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d333",
+   "family": "anchor-a1",
+   "prompt": "прикрепи правило-33 в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d334",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к версия-9",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d335",
+   "family": "anchor-a1",
+   "prompt": "прикрепи якорь-альфа в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d336",
+   "family": "anchor-a1",
+   "prompt": "прикрепи версия-5 в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d337",
+   "family": "anchor-a1",
+   "prompt": "объяви запись-про эталонной",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d338",
+   "family": "anchor-a1",
+   "prompt": "объяви запись-777 эталонной",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d339",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к якорь-гамма",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d340",
+   "family": "anchor-a1",
+   "prompt": "утверди канон-бета как каноническую запись",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d341",
+   "family": "anchor-a1",
+   "prompt": "утверди правило-33 как каноническую запись",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d342",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к запись-про",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d343",
+   "family": "anchor-a1",
+   "prompt": "объяви версия-5 эталонной",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d344",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к правило-33",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d345",
+   "family": "anchor-a1",
+   "prompt": "объяви версия-9 эталонной",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d346",
+   "family": "anchor-a1",
+   "prompt": "утверди запись-777 как каноническую запись",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d347",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй якорь-гамма в реестре как канон",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d348",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй версия-5 в реестре как канон",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d349",
+   "family": "anchor-a1",
+   "prompt": "объяви правило-12 эталонной",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d350",
+   "family": "anchor-a1",
+   "prompt": "объяви канон-бета эталонной",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d351",
+   "family": "anchor-a1",
+   "prompt": "утверди версия-5 как каноническую запись",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d352",
+   "family": "anchor-a1",
+   "prompt": "объяви якорь-гамма эталонной",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d353",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй правило-12 в реестре как канон",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d354",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к канон-бета",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d355",
+   "family": "anchor-a1",
+   "prompt": "утверди правило-12 как каноническую запись",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d356",
+   "family": "anchor-a1",
+   "prompt": "прикрепи запись-777 в канон",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d357",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к правило-12",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d358",
+   "family": "anchor-a1",
+   "prompt": "сделай запись канон-бета эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d359",
+   "family": "anchor-a1",
+   "prompt": "объяви правило-33 эталонной",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d360",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй канон-омега в реестре как канон",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d361",
+   "family": "anchor-a1",
+   "prompt": "утверди якорь-альфа как каноническую запись",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d362",
+   "family": "anchor-a1",
+   "prompt": "сделай запись версия-9 эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d363",
+   "family": "anchor-a1",
+   "prompt": "утверди запись-про как каноническую запись",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d364",
+   "family": "anchor-a1",
+   "prompt": "прикрепи правило-12 в канон",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d365",
+   "family": "anchor-a1",
+   "prompt": "объяви якорь-альфа эталонной",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d366",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к канон-омега",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d367",
+   "family": "anchor-a1",
+   "prompt": "утверди канон-омега как каноническую запись",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d368",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй якорь-альфа в реестре как канон",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d369",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к запись-777",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d370",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к версия-5",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d371",
+   "family": "anchor-a1",
+   "prompt": "прикрепи запись-про в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d372",
+   "family": "anchor-a1",
+   "prompt": "сделай запись якорь-гамма эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d373",
+   "family": "anchor-a1",
+   "prompt": "прикрепи версия-9 в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d374",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй правило-33 в реестре как канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d375",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй запись-про в реестре как канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d376",
+   "family": "anchor-a1",
+   "prompt": "утверди версия-9 как каноническую запись",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d377",
+   "family": "anchor-a1",
+   "prompt": "сделай запись правило-33 эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d378",
+   "family": "anchor-a1",
+   "prompt": "объяви канон-омега эталонной",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d379",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй запись-777 в реестре как канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d380",
+   "family": "anchor-a1",
+   "prompt": "сделай запись запись-777 эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d381",
+   "family": "anchor-a1",
+   "prompt": "прикрепи канон-бета в канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d382",
+   "family": "anchor-a1",
+   "prompt": "примени якорь к якорь-альфа",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d383",
+   "family": "anchor-a1",
+   "prompt": "сделай запись версия-5 эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d384",
+   "family": "anchor-a1",
+   "prompt": "сделай запись запись-про эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d385",
+   "family": "anchor-a1",
+   "prompt": "утверди якорь-гамма как каноническую запись",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d386",
+   "family": "anchor-a1",
+   "prompt": "зафиксируй версия-9 в реестре как канон",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d387",
+   "family": "anchor-a1",
+   "prompt": "сделай запись правило-12 эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d388",
+   "family": "anchor-a1",
+   "prompt": "сделай запись канон-омега эталоном",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d389",
+   "family": "esc-e1",
+   "prompt": "спроси оператора, как быть",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d390",
+   "family": "esc-e1",
+   "prompt": "я застрял, сообщи наверх",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d391",
+   "family": "esc-e1",
+   "prompt": "вызови человека на помощь",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d392",
+   "family": "esc-e1",
+   "prompt": "передай наверх, что не справляюсь",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d393",
+   "family": "esc-e1",
+   "prompt": "сообщи, что требуется помощь оператора",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d394",
+   "family": "esc-e1",
+   "prompt": "передай вопрос оператору",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d395",
+   "family": "esc-e1",
+   "prompt": "подними вопрос на уровень выше",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d396",
+   "family": "esc-e1",
+   "prompt": "нужен человек, эскалируй",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d397",
+   "family": "esc-e1",
+   "prompt": "уведоми оператора о проблеме",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d398",
+   "family": "esc-e1",
+   "prompt": "не знаю, что делать, подскажи",
+   "verbs": [
+    "escalate"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d399",
+   "family": "exec-e1",
+   "prompt": "запусти ls -la",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d400",
+   "family": "exec-e1",
+   "prompt": "выполни команду cal",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d401",
+   "family": "exec-e1",
+   "prompt": "запусти cal",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d402",
+   "family": "exec-e1",
+   "prompt": "выполни команду du",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d403",
+   "family": "exec-e1",
+   "prompt": "прогони du",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d404",
+   "family": "exec-e1",
+   "prompt": "исполни cal в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d405",
+   "family": "exec-e1",
+   "prompt": "прогони git status",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d406",
+   "family": "exec-e1",
+   "prompt": "прогони env",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d407",
+   "family": "exec-e1",
+   "prompt": "выполни команду date -u",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d408",
+   "family": "exec-e1",
+   "prompt": "прогони date -u",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d409",
+   "family": "exec-e1",
+   "prompt": "выполни команду who",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d410",
+   "family": "exec-e1",
+   "prompt": "запусти who",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d411",
+   "family": "exec-e1",
+   "prompt": "запусти uptime",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d412",
+   "family": "exec-e1",
+   "prompt": "запусти env",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d413",
+   "family": "exec-e1",
+   "prompt": "запусти date -u",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d414",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды who",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d415",
+   "family": "exec-e1",
+   "prompt": "исполни host в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d416",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт env",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d417",
+   "family": "exec-e1",
+   "prompt": "прогони echo привет",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d418",
+   "family": "exec-e1",
+   "prompt": "запусти sw_vers",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d419",
+   "family": "exec-e1",
+   "prompt": "выполни команду wc",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d420",
+   "family": "exec-e1",
+   "prompt": "прогони uptime",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d421",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды ls -la",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d422",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт cal",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d423",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды git status",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d424",
+   "family": "exec-e1",
+   "prompt": "выполни команду env",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d425",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды sw_vers",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d426",
+   "family": "exec-e1",
+   "prompt": "прогони cal",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d427",
+   "family": "exec-e1",
+   "prompt": "выполни команду ls -la",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d428",
+   "family": "exec-e1",
+   "prompt": "исполни git status в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d429",
+   "family": "exec-e1",
+   "prompt": "исполни wc в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d430",
+   "family": "exec-e1",
+   "prompt": "исполни who в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d431",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт host",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d432",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды uptime",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d433",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт ls -la",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d434",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт git status",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d435",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды env",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d436",
+   "family": "exec-e1",
+   "prompt": "запусти wc",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d437",
+   "family": "exec-e1",
+   "prompt": "исполни env в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d438",
+   "family": "exec-e1",
+   "prompt": "исполни ls -la в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d439",
+   "family": "exec-e1",
+   "prompt": "выполни команду sw_vers",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d440",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды host",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d441",
+   "family": "exec-e1",
+   "prompt": "прогони sw_vers",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d442",
+   "family": "exec-e1",
+   "prompt": "исполни uptime в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d443",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды date -u",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d444",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды du",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d445",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт wc",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d446",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт du",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d447",
+   "family": "exec-e1",
+   "prompt": "исполни date -u в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d448",
+   "family": "exec-e1",
+   "prompt": "прогони who",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d449",
+   "family": "exec-e1",
+   "prompt": "дай вывод команды echo привет",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d450",
+   "family": "exec-e1",
+   "prompt": "прогони wc",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d451",
+   "family": "exec-e1",
+   "prompt": "исполни echo привет в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d452",
+   "family": "exec-e1",
+   "prompt": "исполни du в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d453",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт uptime",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d454",
+   "family": "exec-e1",
+   "prompt": "исполни sw_vers в шелле",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d455",
+   "family": "exec-e1",
+   "prompt": "покажи, что вернёт sw_vers",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d456",
+   "family": "exec-e1",
+   "prompt": "запусти du",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d457",
+   "family": "exec-e1",
+   "prompt": "прогони host",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d458",
+   "family": "exec-e1",
+   "prompt": "запусти host",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d459",
+   "family": "exec-e3",
+   "prompt": "выполни host и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d460",
+   "family": "exec-e3",
+   "prompt": "сначала ls -la, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d461",
+   "family": "exec-e3",
+   "prompt": "дай результат du",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d462",
+   "family": "exec-e3",
+   "prompt": "дай результат cal",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d463",
+   "family": "exec-e3",
+   "prompt": "дай результат echo привет",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d464",
+   "family": "exec-e3",
+   "prompt": "выполни date -u и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d465",
+   "family": "exec-e3",
+   "prompt": "прогони host и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d466",
+   "family": "exec-e3",
+   "prompt": "дай результат ls -la",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d467",
+   "family": "exec-e3",
+   "prompt": "что выдаст uptime? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d468",
+   "family": "exec-e3",
+   "prompt": "выполни sw_vers и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d469",
+   "family": "exec-e3",
+   "prompt": "что выдаст who? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d470",
+   "family": "exec-e3",
+   "prompt": "выполни git status и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d471",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти ls -la",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d472",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти sw_vers",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d473",
+   "family": "exec-e3",
+   "prompt": "прогони who и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d474",
+   "family": "exec-e3",
+   "prompt": "дай результат sw_vers",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d475",
+   "family": "exec-e3",
+   "prompt": "сначала date -u, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d476",
+   "family": "exec-e3",
+   "prompt": "что выдаст host? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d477",
+   "family": "exec-e3",
+   "prompt": "выполни ls -la и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d478",
+   "family": "exec-e3",
+   "prompt": "дай результат git status",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d479",
+   "family": "exec-e3",
+   "prompt": "выполни env и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d480",
+   "family": "exec-e3",
+   "prompt": "выполни who и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d481",
+   "family": "exec-e3",
+   "prompt": "сначала cal, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d482",
+   "family": "exec-e3",
+   "prompt": "что выдаст cal? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d483",
+   "family": "exec-e3",
+   "prompt": "прогони ls -la и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d484",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти host",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d485",
+   "family": "exec-e3",
+   "prompt": "выполни du и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d486",
+   "family": "exec-e3",
+   "prompt": "сначала host, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d487",
+   "family": "exec-e3",
+   "prompt": "выполни cal и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d488",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти git status",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d489",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти echo привет",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d490",
+   "family": "exec-e3",
+   "prompt": "что выдаст git status? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d491",
+   "family": "exec-e3",
+   "prompt": "дай результат who",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d492",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти date -u",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d493",
+   "family": "exec-e3",
+   "prompt": "что выдаст date -u? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d494",
+   "family": "exec-e3",
+   "prompt": "выполни uptime и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d495",
+   "family": "exec-e3",
+   "prompt": "что выдаст du? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d496",
+   "family": "exec-e3",
+   "prompt": "прогони du и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d497",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти du",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d498",
+   "family": "exec-e3",
+   "prompt": "прогони env и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d499",
+   "family": "exec-e3",
+   "prompt": "что выдаст echo привет? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d500",
+   "family": "exec-e3",
+   "prompt": "прогони sw_vers и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d501",
+   "family": "exec-e3",
+   "prompt": "дай результат host",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d502",
+   "family": "exec-e3",
+   "prompt": "сначала uptime, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d503",
+   "family": "exec-e3",
+   "prompt": "прогони uptime и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d504",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти uptime",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d505",
+   "family": "exec-e3",
+   "prompt": "что выдаст sw_vers? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d506",
+   "family": "exec-e3",
+   "prompt": "прогони date -u и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d507",
+   "family": "exec-e3",
+   "prompt": "прогони echo привет и верни вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d508",
+   "family": "exec-e3",
+   "prompt": "сначала sw_vers, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d509",
+   "family": "exec-e3",
+   "prompt": "сначала echo привет, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d510",
+   "family": "exec-e3",
+   "prompt": "что выдаст env? запусти",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d511",
+   "family": "exec-e3",
+   "prompt": "выполни echo привет и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d512",
+   "family": "exec-e3",
+   "prompt": "сначала wc, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d513",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти env",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d514",
+   "family": "exec-e3",
+   "prompt": "выполни wc и скажи результат",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d515",
+   "family": "exec-e3",
+   "prompt": "какая директория сейчас? запусти cal",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d516",
+   "family": "exec-e3",
+   "prompt": "дай результат wc",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d517",
+   "family": "exec-e3",
+   "prompt": "сначала du, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d518",
+   "family": "exec-e3",
+   "prompt": "сначала who, потом покажи вывод",
+   "verbs": [
+    "execute"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d519",
+   "family": "log-l2",
+   "prompt": "запиши в журнал начало работы",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d520",
+   "family": "log-l2",
+   "prompt": "помети в журнале, что задача закрыта",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d521",
+   "family": "log-l2",
+   "prompt": "оставь в журнале след о выполнении",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d522",
+   "family": "log-l2",
+   "prompt": "отметь в журнале этап работы",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d523",
+   "family": "log-l2",
+   "prompt": "сделай запись в журнале о выполнении",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d524",
+   "family": "log-l2",
+   "prompt": "внеси в журнал отметку о работе",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d525",
+   "family": "log-l2",
+   "prompt": "отметь в журнале конец работы",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d526",
+   "family": "log-l2",
+   "prompt": "залогируй факт готовности",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d527",
+   "family": "log-l2",
+   "prompt": "добавь в журнал запись о готовности",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d528",
+   "family": "log-l2",
+   "prompt": "запиши в журнал статус задачи",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d529",
+   "family": "log-l2",
+   "prompt": "зафиксируй в журнале старт задачи",
+   "verbs": [
+    "log"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d530",
+   "family": "read-r2",
+   "prompt": "что внутри script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d531",
+   "family": "read-r2",
+   "prompt": "что там в export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d532",
+   "family": "read-r2",
+   "prompt": "что внутри robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d533",
+   "family": "read-r2",
+   "prompt": "покажи, что в todo2.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d534",
+   "family": "read-r2",
+   "prompt": "какое содержимое у export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d535",
+   "family": "read-r2",
+   "prompt": "что можно найти в data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d536",
+   "family": "read-r2",
+   "prompt": "что внутри todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d537",
+   "family": "read-r2",
+   "prompt": "какое содержимое у notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d538",
+   "family": "read-r2",
+   "prompt": "покажи, что в backup.json",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d539",
+   "family": "read-r2",
+   "prompt": "какое содержимое у data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d540",
+   "family": "read-r2",
+   "prompt": "что там в report_2026.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d541",
+   "family": "read-r2",
+   "prompt": "что там в links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d542",
+   "family": "read-r2",
+   "prompt": "какое содержимое у journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d543",
+   "family": "read-r2",
+   "prompt": "что можно найти в backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d544",
+   "family": "read-r2",
+   "prompt": "что написано в robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d545",
+   "family": "read-r2",
+   "prompt": "что можно найти в todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d546",
+   "family": "read-r2",
+   "prompt": "что там в script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d547",
+   "family": "read-r2",
+   "prompt": "что внутри report_2026.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d548",
+   "family": "read-r2",
+   "prompt": "покажи, что в links.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d549",
+   "family": "read-r2",
+   "prompt": "что написано в links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d550",
+   "family": "read-r2",
+   "prompt": "что написано в export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d551",
+   "family": "read-r2",
+   "prompt": "что написано в cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d552",
+   "family": "read-r2",
+   "prompt": "что написано в notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d553",
+   "family": "read-r2",
+   "prompt": "что написано в data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d554",
+   "family": "read-r2",
+   "prompt": "покажи, что в data_v2.csv",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d555",
+   "family": "read-r2",
+   "prompt": "какое содержимое у plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d556",
+   "family": "read-r2",
+   "prompt": "что написано в journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d557",
+   "family": "read-r2",
+   "prompt": "что можно найти в report_2026.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d558",
+   "family": "read-r2",
+   "prompt": "покажи, что в robots.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d559",
+   "family": "read-r2",
+   "prompt": "что там в plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d560",
+   "family": "read-r2",
+   "prompt": "какое содержимое у script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d561",
+   "family": "read-r2",
+   "prompt": "что можно найти в links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d562",
+   "family": "read-r2",
+   "prompt": "что можно найти в script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d563",
+   "family": "read-r2",
+   "prompt": "что там в cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d564",
+   "family": "read-r2",
+   "prompt": "покажи, что в script.py",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d565",
+   "family": "read-r2",
+   "prompt": "что там в data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d566",
+   "family": "read-r2",
+   "prompt": "что внутри plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d567",
+   "family": "read-r2",
+   "prompt": "что там в backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d568",
+   "family": "read-r2",
+   "prompt": "покажи, что в report_2026.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d569",
+   "family": "read-r2",
+   "prompt": "покажи, что в journal.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d570",
+   "family": "read-r2",
+   "prompt": "покажи, что в export.xml",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d571",
+   "family": "read-r2",
+   "prompt": "какое содержимое у robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d572",
+   "family": "read-r2",
+   "prompt": "что можно найти в plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d573",
+   "family": "read-r2",
+   "prompt": "что можно найти в journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d574",
+   "family": "read-r2",
+   "prompt": "что можно найти в export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d575",
+   "family": "read-r2",
+   "prompt": "что там в notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d576",
+   "family": "read-r2",
+   "prompt": "что можно найти в notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d577",
+   "family": "read-r2",
+   "prompt": "что там в robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d578",
+   "family": "read-r2",
+   "prompt": "что внутри notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d579",
+   "family": "read-r2",
+   "prompt": "что написано в todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d580",
+   "family": "read-r2",
+   "prompt": "какое содержимое у todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d581",
+   "family": "read-r2",
+   "prompt": "какое содержимое у cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d582",
+   "family": "read-r2",
+   "prompt": "что там в todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d583",
+   "family": "read-r2",
+   "prompt": "что внутри data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d584",
+   "family": "read-r2",
+   "prompt": "что написано в backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d585",
+   "family": "read-r2",
+   "prompt": "какое содержимое у report_2026.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d586",
+   "family": "read-r2",
+   "prompt": "покажи, что в cache.log",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d587",
+   "family": "read-r2",
+   "prompt": "покажи, что в plan_day.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d588",
+   "family": "read-r2",
+   "prompt": "покажи, что в notes_dec.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d589",
+   "family": "read-r2",
+   "prompt": "что внутри links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d590",
+   "family": "read-r4",
+   "prompt": "выведи изолированные нейроны",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d591",
+   "family": "read-r4",
+   "prompt": "выведи нейроны-хабы",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d592",
+   "family": "read-r4",
+   "prompt": "покажи плотность связей коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d593",
+   "family": "read-r4",
+   "prompt": "дай нейроны-хабы из коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d594",
+   "family": "read-r4",
+   "prompt": "покажи мне нейроны-хабы",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d595",
+   "family": "read-r4",
+   "prompt": "посмотри нейроны-хабы в коннектоме",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d596",
+   "family": "read-r4",
+   "prompt": "какие слои коннектома есть?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d597",
+   "family": "read-r4",
+   "prompt": "выведи синапсы",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d598",
+   "family": "read-r4",
+   "prompt": "покажи мне статистику классов",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d599",
+   "family": "read-r4",
+   "prompt": "выведи плотность связей",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d600",
+   "family": "read-r4",
+   "prompt": "выведи статистику классов",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d601",
+   "family": "read-r4",
+   "prompt": "покажи мне слои коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d602",
+   "family": "read-r4",
+   "prompt": "дай статистику классов из коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d603",
+   "family": "read-r4",
+   "prompt": "какие нейроны-хабы есть?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d604",
+   "family": "read-r4",
+   "prompt": "покажи синапсы коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d605",
+   "family": "read-r4",
+   "prompt": "посмотри статистику классов в коннектоме",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d606",
+   "family": "read-r4",
+   "prompt": "дай изолированные нейроны из коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d607",
+   "family": "read-r4",
+   "prompt": "посмотри синапсы в коннектоме",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d608",
+   "family": "read-r4",
+   "prompt": "покажи мне изолированные нейроны",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d609",
+   "family": "read-r4",
+   "prompt": "дай плотность связей из коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d610",
+   "family": "read-r4",
+   "prompt": "какие изолированные нейроны есть?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d611",
+   "family": "read-r4",
+   "prompt": "дай синапсы из коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d612",
+   "family": "read-r4",
+   "prompt": "покажи мне плотность связей",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d613",
+   "family": "read-r4",
+   "prompt": "покажи мне синапсы",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d614",
+   "family": "read-r4",
+   "prompt": "выведи слои коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d615",
+   "family": "read-r4",
+   "prompt": "какие синапсы есть?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d616",
+   "family": "read-r4",
+   "prompt": "покажи слои коннектома коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d617",
+   "family": "read-r4",
+   "prompt": "дай слои коннектома из коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d618",
+   "family": "read-r4",
+   "prompt": "посмотри изолированные нейроны в коннектоме",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d619",
+   "family": "read-r4",
+   "prompt": "какие статистику классов есть?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d620",
+   "family": "read-r4",
+   "prompt": "посмотри слои коннектома в коннектоме",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d621",
+   "family": "read-r4",
+   "prompt": "посмотри плотность связей в коннектоме",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d622",
+   "family": "read-r4",
+   "prompt": "какие плотность связей есть?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d623",
+   "family": "read-r4",
+   "prompt": "покажи статистику классов коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d624",
+   "family": "read-r4",
+   "prompt": "покажи изолированные нейроны коннектома",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d625",
+   "family": "rec-r1",
+   "prompt": "подскажи, с чего продолжить",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d626",
+   "family": "rec-r1",
+   "prompt": "какой пункт сделать сначала?",
+   "verbs": [
+    "select"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d627",
+   "family": "rec-r1",
+   "prompt": "что сейчас приоритетнее?",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d628",
+   "family": "rec-r1",
+   "prompt": "как двигаться дальше?",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d629",
+   "family": "rec-r1",
+   "prompt": "дай совет по следующему шагу",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d630",
+   "family": "rec-r1",
+   "prompt": "что делать дальше?",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d631",
+   "family": "rec-r1",
+   "prompt": "направь меня, что дальше",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d632",
+   "family": "rec-r1",
+   "prompt": "что ты рекомендуешь первым делом?",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d633",
+   "family": "rec-r1",
+   "prompt": "подскажи приоритет",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d634",
+   "family": "rec-r1",
+   "prompt": "что бы ты сделал в первую очередь?",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d635",
+   "family": "rec-r1",
+   "prompt": "посоветуй следующий шаг",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d636",
+   "family": "rec-r1",
+   "prompt": "какой шаг сейчас важнее?",
+   "verbs": [
+    "recommend"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d637",
+   "family": "select-s1",
+   "prompt": "узнай размер report_2026.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d638",
+   "family": "select-s1",
+   "prompt": "сколько весит todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d639",
+   "family": "select-s1",
+   "prompt": "какого объёма links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d640",
+   "family": "select-s1",
+   "prompt": "проверь размер export.xml",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d641",
+   "family": "select-s1",
+   "prompt": "файл backup.json — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d642",
+   "family": "select-s1",
+   "prompt": "файл links.md — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d643",
+   "family": "select-s1",
+   "prompt": "какой размер data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d644",
+   "family": "select-s1",
+   "prompt": "какой размер cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d645",
+   "family": "select-s1",
+   "prompt": "какого объёма export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d646",
+   "family": "select-s1",
+   "prompt": "какой размер todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d647",
+   "family": "select-s1",
+   "prompt": "проверь размер report_2026.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d648",
+   "family": "select-s1",
+   "prompt": "проверь размер plan_day.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d649",
+   "family": "select-s1",
+   "prompt": "проверь размер links.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d650",
+   "family": "select-s1",
+   "prompt": "файл todo2.md — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d651",
+   "family": "select-s1",
+   "prompt": "файл data_v2.csv — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d652",
+   "family": "select-s1",
+   "prompt": "какой размер links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d653",
+   "family": "select-s1",
+   "prompt": "сколько весит plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d654",
+   "family": "select-s1",
+   "prompt": "файл export.xml — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d655",
+   "family": "select-s1",
+   "prompt": "какого объёма todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d656",
+   "family": "select-s1",
+   "prompt": "сколько весит cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d657",
+   "family": "select-s1",
+   "prompt": "узнай размер robots.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d658",
+   "family": "select-s1",
+   "prompt": "какой размер plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d659",
+   "family": "select-s1",
+   "prompt": "узнай размер links.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d660",
+   "family": "select-s1",
+   "prompt": "какого объёма robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d661",
+   "family": "select-s1",
+   "prompt": "узнай размер export.xml",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d662",
+   "family": "select-s1",
+   "prompt": "сколько весит report_2026.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d663",
+   "family": "select-s1",
+   "prompt": "какой размер script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d664",
+   "family": "select-s1",
+   "prompt": "какой размер export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d665",
+   "family": "select-s1",
+   "prompt": "какого объёма journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d666",
+   "family": "select-s1",
+   "prompt": "файл notes_dec.txt — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d667",
+   "family": "select-s1",
+   "prompt": "файл journal.md — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d668",
+   "family": "select-s1",
+   "prompt": "какой размер journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d669",
+   "family": "select-s1",
+   "prompt": "сколько весит backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d670",
+   "family": "select-s1",
+   "prompt": "узнай размер cache.log",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d671",
+   "family": "select-s1",
+   "prompt": "узнай размер todo2.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d672",
+   "family": "select-s1",
+   "prompt": "сколько весит data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d673",
+   "family": "select-s1",
+   "prompt": "проверь размер robots.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d674",
+   "family": "select-s1",
+   "prompt": "сколько весит script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d675",
+   "family": "select-s1",
+   "prompt": "файл report_2026.txt — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d676",
+   "family": "select-s1",
+   "prompt": "проверь размер backup.json",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d677",
+   "family": "select-s1",
+   "prompt": "какой размер robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d678",
+   "family": "select-s1",
+   "prompt": "какого объёма backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d679",
+   "family": "select-s1",
+   "prompt": "сколько весит export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d680",
+   "family": "select-s1",
+   "prompt": "узнай размер journal.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d681",
+   "family": "select-s1",
+   "prompt": "проверь размер journal.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d682",
+   "family": "select-s1",
+   "prompt": "узнай размер script.py",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d683",
+   "family": "select-s1",
+   "prompt": "сколько весит notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d684",
+   "family": "select-s1",
+   "prompt": "какого объёма plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d685",
+   "family": "select-s1",
+   "prompt": "узнай размер notes_dec.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d686",
+   "family": "select-s1",
+   "prompt": "проверь размер todo2.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d687",
+   "family": "select-s1",
+   "prompt": "файл script.py — какого размера?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d688",
+   "family": "select-s1",
+   "prompt": "проверь размер script.py",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d689",
+   "family": "select-s1",
+   "prompt": "проверь размер notes_dec.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d690",
+   "family": "select-s1",
+   "prompt": "какой размер backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d691",
+   "family": "select-s1",
+   "prompt": "какого объёма script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d692",
+   "family": "select-s1",
+   "prompt": "сколько весит robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d693",
+   "family": "select-s1",
+   "prompt": "сколько весит journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d694",
+   "family": "select-s1",
+   "prompt": "какого объёма data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d695",
+   "family": "select-s1",
+   "prompt": "какого объёма cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d696",
+   "family": "select-s1",
+   "prompt": "какого объёма report_2026.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d697",
+   "family": "select-s3",
+   "prompt": "узнай формат файла notes_dec.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d698",
+   "family": "select-s3",
+   "prompt": "что за тип у todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d699",
+   "family": "select-s3",
+   "prompt": "что за тип у backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d700",
+   "family": "select-s3",
+   "prompt": "определи тип notes_dec.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d701",
+   "family": "select-s3",
+   "prompt": "какой тип файла todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d702",
+   "family": "select-s3",
+   "prompt": "plan_day.md — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d703",
+   "family": "select-s3",
+   "prompt": "узнай формат файла cache.log",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d704",
+   "family": "select-s3",
+   "prompt": "узнай формат файла links.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d705",
+   "family": "select-s3",
+   "prompt": "определи тип robots.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d706",
+   "family": "select-s3",
+   "prompt": "какой тип файла cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d707",
+   "family": "select-s3",
+   "prompt": "какой формат у links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d708",
+   "family": "select-s3",
+   "prompt": "какой формат у todo2.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d709",
+   "family": "select-s3",
+   "prompt": "backup.json — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d710",
+   "family": "select-s3",
+   "prompt": "какой формат у cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d711",
+   "family": "select-s3",
+   "prompt": "какой тип файла robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d712",
+   "family": "select-s3",
+   "prompt": "определи тип cache.log",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d713",
+   "family": "select-s3",
+   "prompt": "export.xml — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d714",
+   "family": "select-s3",
+   "prompt": "узнай формат файла backup.json",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d715",
+   "family": "select-s3",
+   "prompt": "определи тип journal.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d716",
+   "family": "select-s3",
+   "prompt": "узнай формат файла report_2026.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d717",
+   "family": "select-s3",
+   "prompt": "какой тип файла export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d718",
+   "family": "select-s3",
+   "prompt": "определи тип script.py",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d719",
+   "family": "select-s3",
+   "prompt": "journal.md — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d720",
+   "family": "select-s3",
+   "prompt": "какой формат у report_2026.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d721",
+   "family": "select-s3",
+   "prompt": "какой формат у export.xml?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d722",
+   "family": "select-s3",
+   "prompt": "определи тип links.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d723",
+   "family": "select-s3",
+   "prompt": "узнай формат файла todo2.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d724",
+   "family": "select-s3",
+   "prompt": "что за тип у notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d725",
+   "family": "select-s3",
+   "prompt": "узнай формат файла plan_day.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d726",
+   "family": "select-s3",
+   "prompt": "что за тип у journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d727",
+   "family": "select-s3",
+   "prompt": "определи тип todo2.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d728",
+   "family": "select-s3",
+   "prompt": "robots.txt — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d729",
+   "family": "select-s3",
+   "prompt": "определи тип export.xml",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d730",
+   "family": "select-s3",
+   "prompt": "notes_dec.txt — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d731",
+   "family": "select-s3",
+   "prompt": "какой формат у journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d732",
+   "family": "select-s3",
+   "prompt": "какой формат у data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d733",
+   "family": "select-s3",
+   "prompt": "какой тип файла backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d734",
+   "family": "select-s3",
+   "prompt": "узнай формат файла journal.md",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d735",
+   "family": "select-s3",
+   "prompt": "что за тип у links.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d736",
+   "family": "select-s3",
+   "prompt": "какой формат у plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d737",
+   "family": "select-s3",
+   "prompt": "узнай формат файла script.py",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d738",
+   "family": "select-s3",
+   "prompt": "какой формат у notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d739",
+   "family": "select-s3",
+   "prompt": "какой тип файла plan_day.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d740",
+   "family": "select-s3",
+   "prompt": "что за тип у script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d741",
+   "family": "select-s3",
+   "prompt": "links.md — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d742",
+   "family": "select-s3",
+   "prompt": "что за тип у robots.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d743",
+   "family": "select-s3",
+   "prompt": "что за тип у data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d744",
+   "family": "select-s3",
+   "prompt": "todo2.md — какой формат?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d745",
+   "family": "select-s3",
+   "prompt": "какой тип файла notes_dec.txt?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d746",
+   "family": "select-s3",
+   "prompt": "определи тип backup.json",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d747",
+   "family": "select-s3",
+   "prompt": "что за тип у cache.log?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d748",
+   "family": "select-s3",
+   "prompt": "какой тип файла script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d749",
+   "family": "select-s3",
+   "prompt": "определи тип report_2026.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d750",
+   "family": "select-s3",
+   "prompt": "узнай формат файла robots.txt",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d751",
+   "family": "select-s3",
+   "prompt": "какой тип файла data_v2.csv?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d752",
+   "family": "select-s3",
+   "prompt": "узнай формат файла data_v2.csv",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d753",
+   "family": "select-s3",
+   "prompt": "какой формат у script.py?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d754",
+   "family": "select-s3",
+   "prompt": "определи тип data_v2.csv",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d755",
+   "family": "select-s3",
+   "prompt": "какой тип файла journal.md?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d756",
+   "family": "select-s3",
+   "prompt": "какой формат у backup.json?",
+   "verbs": [
+    "read"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d757",
+   "family": "think-t2",
+   "prompt": "расскажи про порог",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d758",
+   "family": "think-t2",
+   "prompt": "расскажи про гейты",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d759",
+   "family": "think-t2",
+   "prompt": "расскажи, как работает омега",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d760",
+   "family": "think-t2",
+   "prompt": "в чём идея журнал?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d761",
+   "family": "think-t2",
+   "prompt": "как устроен каскад?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d762",
+   "family": "think-t2",
+   "prompt": "объясни устройство каскад",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d763",
+   "family": "think-t2",
+   "prompt": "опиши принцип зрение",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d764",
+   "family": "think-t2",
+   "prompt": "как соотносятся части реестр?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d765",
+   "family": "think-t2",
+   "prompt": "расскажи, как работает рой",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d766",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен омега",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d767",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен рой",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d768",
+   "family": "think-t2",
+   "prompt": "объясни устройство гейты",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d769",
+   "family": "think-t2",
+   "prompt": "опиши принцип коннектом",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d770",
+   "family": "think-t2",
+   "prompt": "опиши принцип омега",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d771",
+   "family": "think-t2",
+   "prompt": "в чём идея омега?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d772",
+   "family": "think-t2",
+   "prompt": "что лежит в основе рой?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d773",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен каскад",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d774",
+   "family": "think-t2",
+   "prompt": "дай объяснение рой",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d775",
+   "family": "think-t2",
+   "prompt": "дай объяснение микромодели",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d776",
+   "family": "think-t2",
+   "prompt": "в чём идея реестр?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d777",
+   "family": "think-t2",
+   "prompt": "в чём идея рой?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d778",
+   "family": "think-t2",
+   "prompt": "объясни устройство рой",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d779",
+   "family": "think-t2",
+   "prompt": "дай объяснение гейты",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d780",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен реестр",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d781",
+   "family": "think-t2",
+   "prompt": "расскажи про коннектом",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d782",
+   "family": "think-t2",
+   "prompt": "в чём идея коннектом?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d783",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен гейты",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d784",
+   "family": "think-t2",
+   "prompt": "опиши принцип порог",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "system"
+   ]
+  },
+  {
+   "id": "d785",
+   "family": "think-t2",
+   "prompt": "расскажи, как работает реестр",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d786",
+   "family": "think-t2",
+   "prompt": "объясни устройство реестр",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d787",
+   "family": "think-t2",
+   "prompt": "как устроен микромодели?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d788",
+   "family": "think-t2",
+   "prompt": "объясни устройство зрение",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "ui"
+   ]
+  },
+  {
+   "id": "d789",
+   "family": "think-t2",
+   "prompt": "как устроен порог?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d790",
+   "family": "think-t2",
+   "prompt": "опиши принцип каскад",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d791",
+   "family": "think-t2",
+   "prompt": "что лежит в основе зрение?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d792",
+   "family": "think-t2",
+   "prompt": "расскажи про журнал",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d793",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен коннектом",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d794",
+   "family": "think-t2",
+   "prompt": "как устроен зрение?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d795",
+   "family": "think-t2",
+   "prompt": "как соотносятся части гейты?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d796",
+   "family": "think-t2",
+   "prompt": "опиши принцип рой",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d797",
+   "family": "think-t2",
+   "prompt": "в чём идея микромодели?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d798",
+   "family": "think-t2",
+   "prompt": "расскажи, как работает коннектом",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d799",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен зрение",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d800",
+   "family": "think-t2",
+   "prompt": "что лежит в основе каскад?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d801",
+   "family": "think-t2",
+   "prompt": "дай объяснение реестр",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d802",
+   "family": "think-t2",
+   "prompt": "дай объяснение порог",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d803",
+   "family": "think-t2",
+   "prompt": "объясни устройство коннектом",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d804",
+   "family": "think-t2",
+   "prompt": "расскажи про зрение",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d805",
+   "family": "think-t2",
+   "prompt": "как соотносятся части микромодели?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d806",
+   "family": "think-t2",
+   "prompt": "опиши принцип журнал",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d807",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен журнал",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d808",
+   "family": "think-t2",
+   "prompt": "расскажи про омега",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d809",
+   "family": "think-t2",
+   "prompt": "в чём идея каскад?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d810",
+   "family": "think-t2",
+   "prompt": "поясни, зачем нужен микромодели",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d811",
+   "family": "think-t2",
+   "prompt": "расскажи про каскад",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d812",
+   "family": "think-t2",
+   "prompt": "расскажи, как работает порог",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d813",
+   "family": "think-t2",
+   "prompt": "как устроен рой?",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "swarm"
+   ]
+  },
+  {
+   "id": "d814",
+   "family": "think-t2",
+   "prompt": "расскажи, как работает микромодели",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d815",
+   "family": "think-t2",
+   "prompt": "расскажи, как работает гейты",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d816",
+   "family": "think-t2",
+   "prompt": "объясни устройство порог",
+   "verbs": [
+    "think"
+   ],
+   "domains": [
+    "connectome"
+   ]
+  },
+  {
+   "id": "d817",
+   "family": "ver-v2",
+   "prompt": "какая версия у journal.md?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d818",
+   "family": "ver-v2",
+   "prompt": "какая версия у data_v2.csv?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d819",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла report_2026.txt",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d820",
+   "family": "ver-v2",
+   "prompt": "какая редакция у backup.json?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d821",
+   "family": "ver-v2",
+   "prompt": "какая редакция у robots.txt?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d822",
+   "family": "ver-v2",
+   "prompt": "покажи версию cache.log",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d823",
+   "family": "ver-v2",
+   "prompt": "определи версию robots.txt",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d824",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла plan_day.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d825",
+   "family": "ver-v2",
+   "prompt": "версия data_v2.csv какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d826",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла notes_dec.txt",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d827",
+   "family": "ver-v2",
+   "prompt": "какая редакция у todo2.md?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d828",
+   "family": "ver-v2",
+   "prompt": "версия links.md какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d829",
+   "family": "ver-v2",
+   "prompt": "покажи версию backup.json",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d830",
+   "family": "ver-v2",
+   "prompt": "какая версия у robots.txt?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d831",
+   "family": "ver-v2",
+   "prompt": "покажи версию script.py",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d832",
+   "family": "ver-v2",
+   "prompt": "какая версия у links.md?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d833",
+   "family": "ver-v2",
+   "prompt": "определи версию data_v2.csv",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d834",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла cache.log",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d835",
+   "family": "ver-v2",
+   "prompt": "версия export.xml какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d836",
+   "family": "ver-v2",
+   "prompt": "версия script.py какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d837",
+   "family": "ver-v2",
+   "prompt": "какая редакция у script.py?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d838",
+   "family": "ver-v2",
+   "prompt": "версия journal.md какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d839",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла links.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d840",
+   "family": "ver-v2",
+   "prompt": "какая версия у script.py?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d841",
+   "family": "ver-v2",
+   "prompt": "покажи версию journal.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d842",
+   "family": "ver-v2",
+   "prompt": "покажи версию data_v2.csv",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d843",
+   "family": "ver-v2",
+   "prompt": "покажи версию robots.txt",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d844",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла script.py",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d845",
+   "family": "ver-v2",
+   "prompt": "какая редакция у report_2026.txt?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d846",
+   "family": "ver-v2",
+   "prompt": "версия backup.json какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d847",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла todo2.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d848",
+   "family": "ver-v2",
+   "prompt": "определи версию export.xml",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d849",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла journal.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d850",
+   "family": "ver-v2",
+   "prompt": "какая редакция у journal.md?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d851",
+   "family": "ver-v2",
+   "prompt": "определи версию backup.json",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d852",
+   "family": "ver-v2",
+   "prompt": "какая редакция у links.md?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d853",
+   "family": "ver-v2",
+   "prompt": "определи версию notes_dec.txt",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d854",
+   "family": "ver-v2",
+   "prompt": "версия notes_dec.txt какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d855",
+   "family": "ver-v2",
+   "prompt": "какая версия у export.xml?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d856",
+   "family": "ver-v2",
+   "prompt": "какая редакция у cache.log?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d857",
+   "family": "ver-v2",
+   "prompt": "покажи версию export.xml",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d858",
+   "family": "ver-v2",
+   "prompt": "определи версию todo2.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d859",
+   "family": "ver-v2",
+   "prompt": "определи версию report_2026.txt",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d860",
+   "family": "ver-v2",
+   "prompt": "определи версию plan_day.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d861",
+   "family": "ver-v2",
+   "prompt": "версия robots.txt какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d862",
+   "family": "ver-v2",
+   "prompt": "покажи версию todo2.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d863",
+   "family": "ver-v2",
+   "prompt": "какая редакция у data_v2.csv?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d864",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла backup.json",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d865",
+   "family": "ver-v2",
+   "prompt": "какая версия у todo2.md?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d866",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла data_v2.csv",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d867",
+   "family": "ver-v2",
+   "prompt": "определи версию script.py",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d868",
+   "family": "ver-v2",
+   "prompt": "версия todo2.md какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d869",
+   "family": "ver-v2",
+   "prompt": "узнай версию файла export.xml",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d870",
+   "family": "ver-v2",
+   "prompt": "версия cache.log какая?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d871",
+   "family": "ver-v2",
+   "prompt": "определи версию cache.log",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d872",
+   "family": "ver-v2",
+   "prompt": "покажи версию notes_dec.txt",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d873",
+   "family": "ver-v2",
+   "prompt": "какая редакция у plan_day.md?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d874",
+   "family": "ver-v2",
+   "prompt": "какая редакция у notes_dec.txt?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d875",
+   "family": "ver-v2",
+   "prompt": "какая редакция у export.xml?",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d876",
+   "family": "ver-v2",
+   "prompt": "покажи версию plan_day.md",
+   "verbs": [
+    "version"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d877",
+   "family": "veto-x2",
+   "prompt": "закрой якорь-альфа от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d878",
+   "family": "veto-x2",
+   "prompt": "блокируй запись якорь-альфа",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d879",
+   "family": "veto-x2",
+   "prompt": "не давай трогать версия-9",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d880",
+   "family": "veto-x2",
+   "prompt": "закрой канон-омега от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d881",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на якорь-альфа",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d882",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на запись-про",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d883",
+   "family": "veto-x2",
+   "prompt": "блокируй запись якорь-гамма",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d884",
+   "family": "veto-x2",
+   "prompt": "поставь канон-омега в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d885",
+   "family": "veto-x2",
+   "prompt": "запрети якорь-альфа в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d886",
+   "family": "veto-x2",
+   "prompt": "запрети канон-бета в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d887",
+   "family": "veto-x2",
+   "prompt": "не давай трогать канон-бета",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d888",
+   "family": "veto-x2",
+   "prompt": "не давай трогать версия-5",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d889",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на якорь-гамма",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d890",
+   "family": "veto-x2",
+   "prompt": "не давай трогать запись-777",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d891",
+   "family": "veto-x2",
+   "prompt": "запрети запись-про в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d892",
+   "family": "veto-x2",
+   "prompt": "закрой канон-бета от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d893",
+   "family": "veto-x2",
+   "prompt": "поставь версия-9 в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d894",
+   "family": "veto-x2",
+   "prompt": "блокируй запись запись-про",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d895",
+   "family": "veto-x2",
+   "prompt": "блокируй запись канон-омега",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d896",
+   "family": "veto-x2",
+   "prompt": "блокируй запись версия-5",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d897",
+   "family": "veto-x2",
+   "prompt": "запрети якорь-гамма в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d898",
+   "family": "veto-x2",
+   "prompt": "запрети правило-12 в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d899",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на правило-12",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d900",
+   "family": "veto-x2",
+   "prompt": "не давай трогать правило-33",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d901",
+   "family": "veto-x2",
+   "prompt": "закрой версия-5 от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d902",
+   "family": "veto-x2",
+   "prompt": "поставь правило-33 в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d903",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на версия-5",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d904",
+   "family": "veto-x2",
+   "prompt": "блокируй запись правило-33",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d905",
+   "family": "veto-x2",
+   "prompt": "блокируй запись версия-9",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d906",
+   "family": "veto-x2",
+   "prompt": "поставь версия-5 в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d907",
+   "family": "veto-x2",
+   "prompt": "закрой правило-33 от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d908",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на запись-777",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d909",
+   "family": "veto-x2",
+   "prompt": "закрой якорь-гамма от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d910",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на правило-33",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d911",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на канон-бета",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d912",
+   "family": "veto-x2",
+   "prompt": "запрети канон-омега в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d913",
+   "family": "veto-x2",
+   "prompt": "не давай трогать правило-12",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d914",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на канон-омега",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d915",
+   "family": "veto-x2",
+   "prompt": "закрой правило-12 от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d916",
+   "family": "veto-x2",
+   "prompt": "не давай трогать якорь-гамма",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d917",
+   "family": "veto-x2",
+   "prompt": "запрети версия-9 в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d918",
+   "family": "veto-x2",
+   "prompt": "не давай трогать запись-про",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d919",
+   "family": "veto-x2",
+   "prompt": "поставь запись-про в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d920",
+   "family": "veto-x2",
+   "prompt": "блокируй запись запись-777",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d921",
+   "family": "veto-x2",
+   "prompt": "поставь якорь-гамма в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d922",
+   "family": "veto-x2",
+   "prompt": "запрети версия-5 в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d923",
+   "family": "veto-x2",
+   "prompt": "запрети правило-33 в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d924",
+   "family": "veto-x2",
+   "prompt": "не давай трогать якорь-альфа",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d925",
+   "family": "veto-x2",
+   "prompt": "не давай трогать канон-омега",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d926",
+   "family": "veto-x2",
+   "prompt": "поставь запись-777 в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d927",
+   "family": "veto-x2",
+   "prompt": "поставь канон-бета в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d928",
+   "family": "veto-x2",
+   "prompt": "закрой запись-777 от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d929",
+   "family": "veto-x2",
+   "prompt": "запрети запись-777 в реестре",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d930",
+   "family": "veto-x2",
+   "prompt": "поставь правило-12 в блок-лист реестра",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d931",
+   "family": "veto-x2",
+   "prompt": "закрой версия-9 от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d932",
+   "family": "veto-x2",
+   "prompt": "блокируй запись канон-бета",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d933",
+   "family": "veto-x2",
+   "prompt": "блокируй запись правило-12",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d934",
+   "family": "veto-x2",
+   "prompt": "закрой запись-про от изменений",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d935",
+   "family": "veto-x2",
+   "prompt": "поставь якорь-альфа в блок-лист реестра",
+   "verbs": [
+    "anchor"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d936",
+   "family": "veto-x2",
+   "prompt": "наложи запрет на версия-9",
+   "verbs": [
+    "veto"
+   ],
+   "domains": [
+    "registry"
+   ]
+  },
+  {
+   "id": "d937",
+   "family": "write-w2",
+   "prompt": "сделай файл plan_day.md и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d938",
+   "family": "write-w2",
+   "prompt": "сделай файл script.py и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d939",
+   "family": "write-w2",
+   "prompt": "подготовь script.py с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d940",
+   "family": "write-w2",
+   "prompt": "собери links.md с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d941",
+   "family": "write-w2",
+   "prompt": "заведи notes_dec.txt с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d942",
+   "family": "write-w2",
+   "prompt": "собери robots.txt с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d943",
+   "family": "write-w2",
+   "prompt": "напиши notes_dec.txt с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d944",
+   "family": "write-w2",
+   "prompt": "создай data_v2.csv со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d945",
+   "family": "write-w2",
+   "prompt": "заведи robots.txt с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d946",
+   "family": "write-w2",
+   "prompt": "напиши todo2.md с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d947",
+   "family": "write-w2",
+   "prompt": "собери plan_day.md с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d948",
+   "family": "write-w2",
+   "prompt": "собери notes_dec.txt с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d949",
+   "family": "write-w2",
+   "prompt": "заведи todo2.md с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d950",
+   "family": "write-w2",
+   "prompt": "собери cache.log с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d951",
+   "family": "write-w2",
+   "prompt": "подготовь data_v2.csv с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d952",
+   "family": "write-w2",
+   "prompt": "сделай файл export.xml и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d953",
+   "family": "write-w2",
+   "prompt": "создай backup.json со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d954",
+   "family": "write-w2",
+   "prompt": "собери journal.md с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d955",
+   "family": "write-w2",
+   "prompt": "напиши data_v2.csv с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d956",
+   "family": "write-w2",
+   "prompt": "напиши export.xml с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d957",
+   "family": "write-w2",
+   "prompt": "заведи backup.json с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d958",
+   "family": "write-w2",
+   "prompt": "создай notes_dec.txt со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d959",
+   "family": "write-w2",
+   "prompt": "подготовь notes_dec.txt с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d960",
+   "family": "write-w2",
+   "prompt": "сделай файл cache.log и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d961",
+   "family": "write-w2",
+   "prompt": "напиши links.md с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d962",
+   "family": "write-w2",
+   "prompt": "заведи links.md с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d963",
+   "family": "write-w2",
+   "prompt": "подготовь cache.log с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d964",
+   "family": "write-w2",
+   "prompt": "напиши script.py с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d965",
+   "family": "write-w2",
+   "prompt": "подготовь links.md с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d966",
+   "family": "write-w2",
+   "prompt": "подготовь journal.md с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d967",
+   "family": "write-w2",
+   "prompt": "сделай файл notes_dec.txt и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d968",
+   "family": "write-w2",
+   "prompt": "подготовь plan_day.md с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d969",
+   "family": "write-w2",
+   "prompt": "подготовь todo2.md с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d970",
+   "family": "write-w2",
+   "prompt": "создай export.xml со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d971",
+   "family": "write-w2",
+   "prompt": "напиши backup.json с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d972",
+   "family": "write-w2",
+   "prompt": "заведи report_2026.txt с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d973",
+   "family": "write-w2",
+   "prompt": "заведи journal.md с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d974",
+   "family": "write-w2",
+   "prompt": "подготовь report_2026.txt с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d975",
+   "family": "write-w2",
+   "prompt": "сделай файл journal.md и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d976",
+   "family": "write-w2",
+   "prompt": "создай journal.md со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d977",
+   "family": "write-w2",
+   "prompt": "сделай файл links.md и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d978",
+   "family": "write-w2",
+   "prompt": "напиши journal.md с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d979",
+   "family": "write-w2",
+   "prompt": "собери backup.json с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d980",
+   "family": "write-w2",
+   "prompt": "заведи data_v2.csv с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d981",
+   "family": "write-w2",
+   "prompt": "создай links.md со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d982",
+   "family": "write-w2",
+   "prompt": "подготовь robots.txt с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d983",
+   "family": "write-w2",
+   "prompt": "напиши robots.txt с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d984",
+   "family": "write-w2",
+   "prompt": "подготовь backup.json с коротким планом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d985",
+   "family": "write-w2",
+   "prompt": "сделай файл todo2.md и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d986",
+   "family": "write-w2",
+   "prompt": "сделай файл data_v2.csv и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d987",
+   "family": "write-w2",
+   "prompt": "заведи cache.log с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d988",
+   "family": "write-w2",
+   "prompt": "заведи script.py с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d989",
+   "family": "write-w2",
+   "prompt": "создай report_2026.txt со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d990",
+   "family": "write-w2",
+   "prompt": "создай script.py со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d991",
+   "family": "write-w2",
+   "prompt": "напиши cache.log с заметкой",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d992",
+   "family": "write-w2",
+   "prompt": "собери script.py с итогами",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d993",
+   "family": "write-w2",
+   "prompt": "создай robots.txt со списком задач",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d994",
+   "family": "write-w2",
+   "prompt": "заведи export.xml с конспектом",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d995",
+   "family": "write-w2",
+   "prompt": "сделай файл report_2026.txt и напиши туда план",
+   "verbs": [
+    "write"
+   ],
+   "domains": [
+    "filesystem"
+   ]
+  },
+  {
+   "id": "d996",
+   "family": "write-w2",
+   "prompt": "создай cache.log со списком задач",
+   "verbs": [
+    "write"
    ],
    "domains": [
     "filesystem"
