@@ -1,87 +1,26 @@
 {
-  "started_utc": "2026-12-21T17:43:49+00:00",
+  "started_utc": "2026-12-22T19:29:36+00:00",
   "held_sha256": "c4ab6f9ef1c1a49150b6cd0971313452b38cdac0b15b6586c4bfcf00f838a39b",
-  "source_sha256": "43b3590148bb206742e3d079dee5dc50dd17a5e0b05d588e932f40636860f01e",
+  "source_sha256": "db0ce4ae813771ae634d8d89c34a72b50876924c6284f1bb4062a10c342b6813",
   "seed": 20260101,
-  "baseline_rules": {
-    "cases": 152,
-    "answered": 114,
-    "coverage": 0.75,
-    "verb_correct": 114,
-    "domain_correct": 101,
-    "joint_correct": 101,
-    "verb_accuracy_of_all": 0.75,
-    "domain_accuracy_of_all": 0.6645,
-    "joint_of_all": 0.6645,
-    "verb_accuracy_of_answered": 1.0,
-    "domain_accuracy_of_answered": 0.886,
-    "joint_of_answered": 0.886,
-    "per_verb": {
-      "read": [
-        60,
-        60,
-        57
-      ],
-      "write": [
-        10,
-        10,
-        10
-      ],
-      "log": [
-        2,
-        2,
-        0
-      ],
-      "recommend": [
-        2,
-        2,
-        1
-      ],
-      "veto": [
-        10,
-        10,
-        10
-      ],
-      "anchor": [
-        10,
-        10,
-        7
-      ],
-      "escalate": [
-        2,
-        2,
-        0
-      ],
-      "version": [
-        2,
-        2,
-        0
-      ],
-      "execute": [
-        16,
-        16,
-        16
-      ]
-    }
-  },
   "model": {
     "cases": 152,
     "answered": 151,
     "coverage": 0.9934,
     "verb_correct": 112,
-    "domain_correct": 99,
-    "joint_correct": 77,
+    "domain_correct": 106,
+    "joint_correct": 82,
     "verb_accuracy_of_all": 0.7368,
-    "domain_accuracy_of_all": 0.6513,
-    "joint_of_all": 0.5066,
+    "domain_accuracy_of_all": 0.6974,
+    "joint_of_all": 0.5395,
     "verb_accuracy_of_answered": 0.7417,
-    "domain_accuracy_of_answered": 0.6556,
-    "joint_of_answered": 0.5099,
+    "domain_accuracy_of_answered": 0.702,
+    "joint_of_answered": 0.543,
     "per_verb": {
       "write": [
         39,
-        23,
-        31
+        22,
+        36
       ],
       "read": [
         60,
@@ -90,7 +29,7 @@
       ],
       "log": [
         3,
-        0,
+        1,
         1
       ],
       "recommend": [
@@ -106,7 +45,7 @@
       "anchor": [
         10,
         0,
-        0
+        2
       ],
       "escalate": [
         2,
@@ -115,18 +54,18 @@
       ],
       "version": [
         2,
-        1,
+        2,
         2
       ],
       "execute": [
         16,
         16,
-        9
+        10
       ],
       "select": [
         5,
-        4,
-        2
+        3,
+        1
       ],
       "think": [
         2,
